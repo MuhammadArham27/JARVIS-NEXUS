@@ -1,0 +1,28 @@
+name: JARVIS isolated diagnostics
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: windows-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python -m pip install -r requirements.txt -r requirements-test.txt
+      - run: npm install
+        working-directory: desktop
+      - shell: pwsh
+        working-directory: desktop
+        run: |
+          $env:PLAYWRIGHT_BROWSERS_PATH = "$pwd\.qa-browser"
+          npx playwright install chromium
+      - run: python -m jarvis.selftest
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: jarvis-diagnostic-report
+          path: reports/

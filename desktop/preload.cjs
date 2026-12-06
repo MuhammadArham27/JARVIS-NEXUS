@@ -1,0 +1,21 @@
+const { contextBridge, ipcRenderer } = require('electron');
+contextBridge.exposeInMainWorld('jarvisDesktop',{
+  platform:process.platform,
+  eclipseTrayToggle:()=>ipcRenderer.invoke('jarvis:eclipse:tray'),
+  primeFullScreen:()=>ipcRenderer.invoke('jarvis:prime:fullscreen'),
+  primeMonitorLayout:()=>ipcRenderer.invoke('jarvis:prime:monitor-layout'),
+  saveCosmosSession:request=>ipcRenderer.invoke('jarvis:cosmos:session:save',{view:String(request?.view||'cosmos').slice(0,60)}),
+  loadCosmosSession:()=>ipcRenderer.invoke('jarvis:cosmos:session:load'),
+  openAnnotator:()=>ipcRenderer.invoke('jarvis:quantum:annotate'),
+  closeAnnotator:()=>ipcRenderer.invoke('jarvis:quantum:annotate-close'),
+  layoutWindows:mode=>ipcRenderer.invoke('jarvis:quantum:layout',mode),
+  openExternal:url=>ipcRenderer.invoke('jarvis:quantum:external',String(url||'')),
+  pickFile:()=>ipcRenderer.invoke('jarvis:choose-document'),
+  readClipboard:()=>ipcRenderer.invoke('jarvis:clipboard:read'),
+  toggleOverlay:()=>ipcRenderer.invoke('jarvis:overlay:toggle'),
+  closeOverlay:()=>ipcRenderer.invoke('jarvis:overlay:close'),
+  focusChat:()=>ipcRenderer.invoke('jarvis:overlay:focus'),
+  sendOverlayPrompt:text=>ipcRenderer.invoke('jarvis:overlay:prompt',String(text||'').slice(0,1800)),
+  onOverlayPrompt:callback=>ipcRenderer.on('jarvis:overlay:prompt',(_event,text)=>callback(String(text||''))),
+  onOverlayChat:callback=>ipcRenderer.on('jarvis:overlay:chat',()=>callback()),
+});

@@ -1,0 +1,13 @@
+# Security and privacy — INFINITY CORE v15.0
+
+- **Explicit actions.** New state changes and physical-device requests require confirmation. Browser/workflow previews are not equivalent to execution. Voice macros are restricted declarative plans, not arbitrary commands.
+- **Local API security.** The new routes are covered by the existing browser-Origin restrictions and application-level safe mode. This is not OS authentication; binding FastAPI to `127.0.0.1` remains mandatory. Malicious local programs can still make direct requests. Never port-forward this server.
+- **File scope.** Only Documents/Desktop/Downloads or the explicit `JARVIS_WORKSPACE` folder are readable by v15 file tools. Symlink input files and files outside approved roots are denied. Previously existing modules use their documented policies.
+- **Browser and external AI.** The council calls configured local Ollama model names. Research can use public internet search. Browsing remains subject to legacy NEBULA restrictions; fetched content must be treated as untrusted. The heuristic threat scanner is not a comprehensive prompt-injection firewall.
+- **Clipboard.** Clipboard reading requires clicking the relevant button inside Electron. A heuristic blocks common secrets; safe entries are stored in in-memory renderer state, not new database rows. Avoid capturing sensitive data; the heuristic can miss them.
+- **Passwords/memory.** V15 encrypted exports use AES-GCM with a scrypt-derived key and random salt/nonce, and do not save the passphrase. Underlying v12 memory entries remain in their **unencrypted local database**. The package verifier only authenticates/decrypts; it never merges or overwrites existing notes.
+- **Physical devices.** Home Assistant requires explicit per-request approval and accepts only localhost HTTP (`127.0.0.1`/`localhost`, default port 8123) and `light.*`, `switch.*`, `scene.*` entities. HTTP redirects are blocked. No device safety or real outcome verification is claimed. Robotics is simulation only.
+- **Recovery.** Hash verification requires a trusted expected digest. It does not perform automatic restoration or modify the source file.
+- **Privacy logs.** V15 audit tables contain event categories, outcomes and timestamps, not prompts, files, credentials, clipboard text or passphrases. Older subsystem databases and their separate retention behaviors are preserved.
+- **Hardware/automation.** Microphone, camera, GPU, Windows automation, local Ollama, phone pairing and Home Assistant have not been fully tested on the user's computer.
+- **Sharing.** The source release excludes `data/`, env credentials, temporary caches, Python bytecode and local test outputs. Backup your `data/` and `jarvis.env` privately when upgrading; do not share them.

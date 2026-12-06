@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "name": "STABLE offline API & permissions",
+      "passed": true,
+      "run": 7,
+      "failures": 0,
+      "errors": 0
+    }
+  ],
+  "note": "Offline temp-data tests only. Windows hardware and Ollama inference were not tested."
+}

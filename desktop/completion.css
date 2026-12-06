@@ -1,0 +1,18 @@
+.completion-view .completion-head{padding:30px;border:1px solid rgba(101,201,255,.24);background:linear-gradient(110deg,rgba(7,19,44,.97),rgba(23,39,71,.75));border-radius:22px;margin-bottom:17px}
+.completion-view .completion-eyebrow{font:700 11px ui-monospace,monospace;letter-spacing:2.8px;color:#83ddf9}
+.completion-view h1{font-size:clamp(26px,3vw,42px);line-height:1.2;margin:9px 0;color:#def6ff}
+.completion-view .completion-head p{max-width:780px;color:#9fc0d8;line-height:1.6}
+.completion-view .completion-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,370px),1fr));gap:14px}
+.completion-view .completion-card{background:rgba(8,20,44,.85);border:1px solid rgba(70,144,212,.25);border-radius:16px;padding:21px;min-width:0}
+.completion-view .completion-card h3{color:#cff5ff;margin:0 0 7px;font-size:18px}
+.completion-view .completion-card p{color:#a8c2d9;font-size:13px;line-height:1.55;margin:0 0 13px}
+.completion-view label{display:block;color:#a8c2df;font-size:12px;letter-spacing:.2px;margin-top:11px}
+.completion-view input{display:block;width:100%;box-sizing:border-box;margin-top:4px;margin-bottom:10px;background:rgba(3,10,28,.9);color:#e5f8ff;padding:11px;border:1px solid rgba(113,173,233,.33);border-radius:9px}
+.completion-view .completion-buttons{display:flex;gap:9px;flex-wrap:wrap;margin:12px 0}
+.completion-view .completion-buttons button{background:rgba(41,119,173,.3);border:1px solid #428fb5;border-radius:9px;color:#ddf7ff;padding:10px 13px;cursor:pointer;font-size:12px}
+.completion-view .completion-buttons button:hover{background:rgba(44,145,211,.55)}
+.completion-view .completion-buttons button:disabled{opacity:.55;cursor:wait}
+.completion-view pre{background:rgba(0,7,20,.79);white-space:pre-wrap;overflow-wrap:anywhere;color:#a5e8ff;border:1px solid rgba(83,178,224,.19);padding:12px;border-radius:10px;min-height:40px;max-height:270px;overflow:auto;font-size:12px}
+.completion-view code{color:#70d0fe}
+.completion-view .completion-warning{border-left:3px solid #ffc87a;padding:8px 12px;color:#e0c7a7;background:rgba(106,72,20,.13);font-size:13px;line-height:1.55}
+.completion-view .completion-tag{font:600 11px ui-monospace,monospace;color:#84f0f9;letter-spacing:1px;margin-bottom:8px}

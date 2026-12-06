@@ -1,0 +1,52 @@
+{
+  "name": "jarvis-nexus-titan",
+  "displayName": "JARVIS NEXUS NEBULA (Local)",
+  "description": "Local-first VS Code companion and review-before-apply pair programmer for NEBULA v14",
+  "version": "14.0.0",
+  "publisher": "local-jarvis",
+  "private": true,
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other",
+    "Programming Languages"
+  ],
+  "activationEvents": [
+    "onCommand:jarvisTitan.health",
+    "onCommand:jarvisTitan.inspect",
+    "onCommand:jarvisTitan.summarize",
+    "onCommand:jarvisTitan.suggestPatch"
+  ],
+  "main": "./extension.cjs",
+  "contributes": {
+    "commands": [
+      {
+        "command": "jarvisTitan.health",
+        "title": "JARVIS: Local service status"
+      },
+      {
+        "command": "jarvisTitan.inspect",
+        "title": "JARVIS: Inspect selected code (local)"
+      },
+      {
+        "command": "jarvisTitan.summarize",
+        "title": "JARVIS: Condense selected text (local)"
+      },
+      {
+        "command": "jarvisTitan.suggestPatch",
+        "title": "JARVIS: Suggest & review local code patch"
+      }
+    ],
+    "configuration": {
+      "title": "JARVIS TITAN",
+      "properties": {
+        "jarvisTitan.endpoint": {
+          "type": "string",
+          "default": "http://127.0.0.1:8000",
+          "description": "Local-only JARVIS Python backend; remote endpoints are not permitted."
+        }
+      }
+    }
+  }
+}

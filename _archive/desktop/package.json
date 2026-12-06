@@ -1,0 +1,50 @@
+{
+  "name": "jarvis-desktop",
+  "version": "19.0.0",
+  "private": true,
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "electron": "electron .",
+    "build": "vite build --base=/ui/",
+    "pack:windows": "electron-builder --win dir --x64"
+  },
+  "devDependencies": {
+    "electron": "^45.0.0",
+    "vite": "^8.3.5",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "ai.jarvis.nexus",
+    "productName": "JarvisNexus",
+    "asar": true,
+    "directories": {
+      "output": "build-electron"
+    },
+    "files": [
+      "dist/**/*",
+      "main.js",
+      "preload.cjs",
+      "overlay.html",
+      "overlay.js",
+      "annotate.html",
+      "annotation.js",
+      "eclipse-tray.png"
+    ],
+    "extraResources": [
+      {
+        "from": "../dist-py/JarvisBackend",
+        "to": "backend/JarvisBackend",
+        "filter": [
+          "**/*"
+        ]
+      }
+    ],
+    "win": {
+      "target": [
+        "dir"
+      ]
+    }
+  }
+}

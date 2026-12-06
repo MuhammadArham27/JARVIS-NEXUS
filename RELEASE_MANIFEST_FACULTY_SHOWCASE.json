@@ -1,0 +1,1206 @@
+{
+  "release": "JARVIS NEXUS INFINITY CORE v15.1 FACULTY SHOWCASE",
+  "previous_release": "INFINITY CORE v15.0",
+  "feature_entries": 324,
+  "verified_new_source_files": [
+    "backend/showcase_routes.py",
+    "desktop/feature-catalog.json",
+    "desktop/feature-showcase.js",
+    "desktop/feature-showcase.css",
+    "tests/test_showcase_smoke.py",
+    "tests/test_showcase_browser.py"
+  ],
+  "excluded_private_data": "All database files, private .env files, credentials, temporary logs, caches and test-generated records",
+  "files": [
+    {
+      "path": ".gitignore",
+      "size_bytes": 469,
+      "sha256": "8c7aaf76d473a10f28bf01e03192ecf7c9559257efdc417032c093210ce6a8df"
+    },
+    {
+      "path": "APEX_COMMAND_PREVIEW.png",
+      "size_bytes": 653393,
+      "sha256": "786579062e26a65c307b949c77388c6a15fe2bbf3c97d457f098f270a7020bcc"
+    },
+    {
+      "path": "APEX_ENGINEERING_PREVIEW.png",
+      "size_bytes": 619517,
+      "sha256": "14f6bf4120f51527fd5b16fc379f1c5a324be454cc694ec0692b9ddafd1f5727"
+    },
+    {
+      "path": "APEX_GUARDIAN_PREVIEW.png",
+      "size_bytes": 629163,
+      "sha256": "f95fa869ae4664d6eadfc5136d20d954e037fe67f464030c6dacaa553c2e4a7c"
+    },
+    {
+      "path": "BUILD_HORIZON_INSTALLER_WINDOWS.bat",
+      "size_bytes": 682,
+      "sha256": "a2d302c031a3e1bcb1a02c6543064905d8db927f887a3db7b120bace6644345c"
+    },
+    {
+      "path": "BUILD_NEBULA_INSTALLER_WINDOWS.bat",
+      "size_bytes": 536,
+      "sha256": "ce561f7f43ad237f2dd4f57b16e4c527cac4ba694b34eacf572fe786b6152658"
+    },
+    {
+      "path": "CHANGELOG_APEX.md",
+      "size_bytes": 1085,
+      "sha256": "82ebc7d7fad261676f43656192545dc541bdd4d55be84e66f9d1f20ee60335a7"
+    },
+    {
+      "path": "CHANGELOG_COSMOS.md",
+      "size_bytes": 2078,
+      "sha256": "3493ee54e7f6a8c55323d8fec2293215b0cabd0b67509235544f769d30776fb9"
+    },
+    {
+      "path": "CHANGELOG_ECLIPSE.md",
+      "size_bytes": 1667,
+      "sha256": "996fd1744f813dc3efca3403138623e958dcde4193a2eb32a2865130d7bfa792"
+    },
+    {
+      "path": "CHANGELOG_FACULTY_SHOWCASE.md",
+      "size_bytes": 827,
+      "sha256": "1b5c021a6d1acd3d53f6f540adebb8f5062fc39738ebe21e0ed30f56bac95cf5"
+    },
+    {
+      "path": "CHANGELOG_HORIZON.md",
+      "size_bytes": 1345,
+      "sha256": "eb495baf3076634f179c0bc36aae1dc037b4100847974f18bb022a9cab3b84bc"
+    },
+    {
+      "path": "CHANGELOG_INFINITY.md",
+      "size_bytes": 1041,
+      "sha256": "1b25928e3006f9010e401c40d20f4a648f33f6267bab5c9bbe2d43d5cd02f073"
+    },
+    {
+      "path": "CHANGELOG_INFINITY_CORE.md",
+      "size_bytes": 1126,
+      "sha256": "1f45832413186ad8b6b6b59bd0e8178eb71676ef56412c61e208a1e7b8a101e2"
+    },
+    {
+      "path": "CHANGELOG_NEBULA.md",
+      "size_bytes": 1278,
+      "sha256": "515cef67f94b476eba24bed64d56ce14c23adff8e55b1253ba042b5f927d57c9"
+    },
+    {
+      "path": "CHANGELOG_OMEGA.md",
+      "size_bytes": 2031,
+      "sha256": "56687708f17ebac01399b65cc01e4c02ebec1fde1685a2aca51fbb5c95e657b2"
+    },
+    {
+      "path": "CHANGELOG_OMEGA_PRIME.md",
+      "size_bytes": 1764,
+      "sha256": "fe2fbdabc64ea14c5f51bff9eb47d6f2487ff4ffbedffb69eea77129ee85ec40"
+    },
+    {
+      "path": "CHANGELOG_QUANTUM.md",
+      "size_bytes": 1397,
+      "sha256": "57072ad60b85b327e5ca9b50665d54051a9b69ab676d06e022aad5efcad9a7ff"
+    },
+    {
+      "path": "CHANGELOG_SINGULARITY.md",
+      "size_bytes": 2285,
+      "sha256": "3bac74d58cd925f19100103bdf165855877b62e06056bba2ae54bf6bdc74c009"
+    },
+    {
+      "path": "CHANGELOG_TITAN.md",
+      "size_bytes": 1164,
+      "sha256": "bf6f8e74807185a414834d5569ed39ac9ef3202e6569a6fbb01c48a0ecec71d7"
+    },
+    {
+      "path": "COSMOS_BRIDGE_PREVIEW.png",
+      "size_bytes": 1199795,
+      "sha256": "f6ffa20be576442f44a52f535aaa080d56362dfd2ad2bc8518e7aec49e29da44"
+    },
+    {
+      "path": "COSMOS_WORKSHOP_PREVIEW.png",
+      "size_bytes": 647118,
+      "sha256": "eae3e28defa6c5f6d9b2e9b5c20a4c39127c990a17f70930d22eeebfffd85482"
+    },
+    {
+      "path": "ECLIPSE_COMMAND_PREVIEW.png",
+      "size_bytes": 787978,
+      "sha256": "7bd9af0b5fe6698def9cda85787387de06b1bdfe2372c3e1125c3aedde87ac16"
+    },
+    {
+      "path": "ECLIPSE_GUARDIAN_PREVIEW.png",
+      "size_bytes": 469059,
+      "sha256": "bd292632d7c49147abb60bc3e91616a25addbf89dd253c5cbc33d6b808d35d5d"
+    },
+    {
+      "path": "EXTENSION_SDK.md",
+      "size_bytes": 1360,
+      "sha256": "fff5f7b453e2cb68668b907d602c35d60b2c1f461ac275ea9e06304d577d1a33"
+    },
+    {
+      "path": "FACULTY_ALL_FEATURES.md",
+      "size_bytes": 28327,
+      "sha256": "2b66923b55faf65145c3794fad7f9e97c8811e842bce62538432918a9ea9b29a"
+    },
+    {
+      "path": "FACULTY_DEMO_GUIDE.md",
+      "size_bytes": 3883,
+      "sha256": "58e0582519a9f5e6adec1e661e57c164a7170d4cc007085311a7a40acb6cecfa"
+    },
+    {
+      "path": "FACULTY_FEATURE_ATLAS_PREVIEW.png",
+      "size_bytes": 262302,
+      "sha256": "99e37f816bca2a62f94a57206fbcd0e915823bc7b3b3bc3150ecd34e8baed5f5"
+    },
+    {
+      "path": "FEATURES_MASTER_LIST.md",
+      "size_bytes": 14756,
+      "sha256": "81dc47aea53618fc97f8c7647972ef7a6612f49c68a90b7442273439d5cf3c78"
+    },
+    {
+      "path": "FEATURE_CATALOG_INDEX.json",
+      "size_bytes": 216666,
+      "sha256": "52480c0d5f1e9e2b60ecf993990b9c88db4d06dcab9278ec24e654f09596bf1a"
+    },
+    {
+      "path": "FEATURE_MATRIX_APEX.md",
+      "size_bytes": 9018,
+      "sha256": "1181bf893f7097441af8b13c60e51039d56fccbd8d32e20ee6d398172e8b7754"
+    },
+    {
+      "path": "FEATURE_MATRIX_COSMOS.md",
+      "size_bytes": 9043,
+      "sha256": "85bfc507e7f5ddd6b0aa1fdd868746d68122ea4340d67274bbdb88cff3766dc3"
+    },
+    {
+      "path": "FEATURE_MATRIX_ECLIPSE.md",
+      "size_bytes": 6664,
+      "sha256": "ec8f95c6f37d752bf9a5b6471ebaf53d1bab10443f6fb5ad06e11f652f453e16"
+    },
+    {
+      "path": "FEATURE_MATRIX_HORIZON.md",
+      "size_bytes": 7380,
+      "sha256": "61ce07a4bc902ce60991ea92344ff254819aed45fdf7ac98d1272407dca44b3a"
+    },
+    {
+      "path": "FEATURE_MATRIX_INFINITY_CORE.md",
+      "size_bytes": 8081,
+      "sha256": "36959496b0831b7b77815abeec29201fa30b13e357ef4668fc2a7def4b460c63"
+    },
+    {
+      "path": "FEATURE_MATRIX_NEBULA.md",
+      "size_bytes": 7634,
+      "sha256": "e02b7c4d5e0f603f00a05fd45166a7c26ae5a76636aa5a4fb36d1d05b56a5ba4"
+    },
+    {
+      "path": "FEATURE_MATRIX_OMEGA_PRIME.md",
+      "size_bytes": 8144,
+      "sha256": "f92e6bd3b71b3787a50808bf4513d480f40f46d754cfb2dbca9d9896ba6c56ae"
+    },
+    {
+      "path": "FEATURE_MATRIX_QUANTUM.md",
+      "size_bytes": 9788,
+      "sha256": "5c65b0fd299e21bb391153d150a7f3127a7c4aa4fbdd9ddf239da409c993a069"
+    },
+    {
+      "path": "FEATURE_MATRIX_SINGULARITY.md",
+      "size_bytes": 7100,
+      "sha256": "803f57cdb22a943bd5a0cb4cc47413256106439f0e8195d93953a45dd3bf7471"
+    },
+    {
+      "path": "FEATURE_MATRIX_TITAN.md",
+      "size_bytes": 7050,
+      "sha256": "7ddb50df8003d3825bbf04b5d4ecde6e6dbc9a353831ce6a2255c1db3be94f6d"
+    },
+    {
+      "path": "HORIZON_COMMAND_PREVIEW.png",
+      "size_bytes": 738242,
+      "sha256": "2381fa1c9032fea813c2e627765fcf0e5aa80c1ca18728dac1a29f3829a915df"
+    },
+    {
+      "path": "HORIZON_INSTALLER.iss",
+      "size_bytes": 1207,
+      "sha256": "7506341e4a0302b83ae7e9c0adb65d28e14920b9cc7aab263435a71bf149f55c"
+    },
+    {
+      "path": "HORIZON_LAB_PREVIEW.png",
+      "size_bytes": 491692,
+      "sha256": "e08464ce995dcdca7e57ea01f19b72471713bef7c21b5df70d682725443bbc15"
+    },
+    {
+      "path": "HORIZON_STUDIO_PREVIEW.png",
+      "size_bytes": 615868,
+      "sha256": "83ed15cf072c14e6d5108c1c4c77d088da671df6d2556ecba28c82b58ac1c69e"
+    },
+    {
+      "path": "INFINITY_CORE_COMMAND_PREVIEW.png",
+      "size_bytes": 530513,
+      "sha256": "cccc0b38b89defcf363ce8d8e5b889963641ee823f8eafece5206d9fd273cc7b"
+    },
+    {
+      "path": "INFINITY_CORE_GUARDIAN_PREVIEW.png",
+      "size_bytes": 507458,
+      "sha256": "f30ae211fabac2d4fddf0c8a1dcdd436e932ad37289eb1dd4cc0dbaedac720c7"
+    },
+    {
+      "path": "INFINITY_CORE_MISSIONS_PREVIEW.png",
+      "size_bytes": 497903,
+      "sha256": "58c434de5cd2fd1b6b2affa588cf918ddbcf6515ec7d3fe13c3597ab3dc46d44"
+    },
+    {
+      "path": "INFINITY_DASHBOARD_PREVIEW.png",
+      "size_bytes": 546533,
+      "sha256": "47a935895fce8e171277d23a693cc113e73e12a757a9327a9e70c726a872b484"
+    },
+    {
+      "path": "INFINITY_STUDIO_PREVIEW.png",
+      "size_bytes": 958741,
+      "sha256": "e9532db6a507101d74e1735a69b6f6e4c6b31bb39e236b0b2af836f820d8222b"
+    },
+    {
+      "path": "INFINITY_VAULT_PREVIEW.png",
+      "size_bytes": 807495,
+      "sha256": "fc0837d44164e8b102154c157db19eccc845148147cb77cd95f5bb51c1861640"
+    },
+    {
+      "path": "INSPIRATION_LINKS.txt",
+      "size_bytes": 791,
+      "sha256": "6b497a1ea13fd090e46429f23a89da94e3f6b3b59e8cf43491d0b815dbf3b22f"
+    },
+    {
+      "path": "INSTALL_ECLIPSE_ACCESSIBILITY_OPTIONAL_WINDOWS.bat",
+      "size_bytes": 558,
+      "sha256": "f292a1109ec05b67a53b2b0d3862a0bee29a64553580c00bcee8372b65476d7b"
+    },
+    {
+      "path": "INSTALL_NEBULA_INTEGRATIONS_OPTIONAL_WINDOWS.bat",
+      "size_bytes": 709,
+      "sha256": "fee53d4adbf50d68b85e54cf7f5f79f3a190b86cfbb3501d978693d9151da70d"
+    },
+    {
+      "path": "INSTALL_TITAN_HARDWARE_OPTIONAL_WINDOWS.bat",
+      "size_bytes": 390,
+      "sha256": "86e0dd4f2cc7a8662fd191ad9d8280b6f892e1f694056fdeb4302df3663b0990"
+    },
+    {
+      "path": "INSTALL_VISION_EXTRAS_WINDOWS.bat",
+      "size_bytes": 395,
+      "sha256": "78eba68d22c4a81615bc4353fbab4fa54e99ad1888894f322ae5e00aa19d3a32"
+    },
+    {
+      "path": "INTEGRATIONS_APEX.md",
+      "size_bytes": 1383,
+      "sha256": "4fefa473df54ce22b90ab30367e2b637ecfd32d937eec2b16a9d1c7f96ea3461"
+    },
+    {
+      "path": "INTEGRATIONS_INFINITY_CORE.md",
+      "size_bytes": 3078,
+      "sha256": "4cf0106d84658e7120429d515c580b33465b5d34ea007a835081365f254e5a3d"
+    },
+    {
+      "path": "INTEGRATIONS_NEBULA.md",
+      "size_bytes": 1799,
+      "sha256": "01b0ab1e35f3477284b51327053ef982ae5e3d0fafa41866cbdc698582093af8"
+    },
+    {
+      "path": "INTEGRATIONS_TITAN.md",
+      "size_bytes": 2074,
+      "sha256": "2593a64c722ede0003a3486552b5c49866b7bbb5857a0f236e7f962b03088a43"
+    },
+    {
+      "path": "NEBULA_COMMAND_PREVIEW.png",
+      "size_bytes": 494981,
+      "sha256": "62017bc921e1bd52a3ef3eeb7ba83e8b60a3d89fb5fe4d422d5d4e63de947fd4"
+    },
+    {
+      "path": "NEBULA_INSTALLER.iss",
+      "size_bytes": 1184,
+      "sha256": "433136a1289944b44aa9c6ef59aa6d30d2cc73346e2683f4992cca05dce72335"
+    },
+    {
+      "path": "NEBULA_MISSIONS_PREVIEW.png",
+      "size_bytes": 501824,
+      "sha256": "685659f7f04558f3535ba1e8d67c731958f096524cc78f8d9539514884e78e40"
+    },
+    {
+      "path": "NEBULA_READINESS_PREVIEW.png",
+      "size_bytes": 468166,
+      "sha256": "ee2b176fdde24018f1ceb7520bf5a268d8843c9b78d0f627f90421b58ba1971c"
+    },
+    {
+      "path": "OMEGA_DASHBOARD_PREVIEW.png",
+      "size_bytes": 543362,
+      "sha256": "8a9b69167950893bf7917d0ace0cde41fb3ded08c2b68447798d0d7a9ac7f8a4"
+    },
+    {
+      "path": "OMEGA_LAB_PREVIEW.png",
+      "size_bytes": 652609,
+      "sha256": "779ba720d2e800732df8d8e229eb62d24285ecc06b9dd6619a7993db19719819"
+    },
+    {
+      "path": "PRIME_BRIDGE_PREVIEW.png",
+      "size_bytes": 703992,
+      "sha256": "b94ad1ec4bf537e9647dd294eac3d38282a70d87b238a93a66043126773c34ab"
+    },
+    {
+      "path": "PRIME_ENGINEERING_PREVIEW.png",
+      "size_bytes": 479837,
+      "sha256": "6badae7c283591d7687fbbfdfd72620dd746c165ba489a938d0afc7a302a3a4d"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 48302,
+      "sha256": "b1d4ea7dbb866f89cae180e17d65998e95dfac2bf9cfb95146a575c6f00f93a2"
+    },
+    {
+      "path": "RELEASE_MANIFEST_APEX.json",
+      "size_bytes": 16134,
+      "sha256": "c7340a23ada88af35ee0dd5bd60fc149f195fa27a9b02ad6f99dbbb97a6dbeca"
+    },
+    {
+      "path": "RELEASE_MANIFEST_COSMOS.json",
+      "size_bytes": 11543,
+      "sha256": "c9873054ce20e08652ebd9597b77ffed261831bf775c2c785af5e3097469d59b"
+    },
+    {
+      "path": "RELEASE_MANIFEST_ECLIPSE.json",
+      "size_bytes": 17787,
+      "sha256": "e18810a58b985d0477d32793f606e3a23776c2e264c0324991345e0d6f06194f"
+    },
+    {
+      "path": "RELEASE_MANIFEST_HORIZON.json",
+      "size_bytes": 19679,
+      "sha256": "d70453fd5b76407deb0aba5d1408ffe16f486bbabb34658989399739f70d1398"
+    },
+    {
+      "path": "RELEASE_MANIFEST_INFINITY_CORE.json",
+      "size_bytes": 23379,
+      "sha256": "4f21d90e343c826187e43fb12417f76d3371d9b8164b312e380f519841bab03b"
+    },
+    {
+      "path": "RELEASE_MANIFEST_NEBULA.json",
+      "size_bytes": 21513,
+      "sha256": "02030a9ee08438b57249aa9b82fb195821bd3061574d91edc3801c2e43024b33"
+    },
+    {
+      "path": "RELEASE_MANIFEST_OMEGA_PRIME.json",
+      "size_bytes": 13080,
+      "sha256": "5bfa6433ac619ef6d12267374577126344374656d7d454da4cc52bafc962165e"
+    },
+    {
+      "path": "RELEASE_MANIFEST_QUANTUM.json",
+      "size_bytes": 1201,
+      "sha256": "670bac12ddd4278445ee6656419eb36d5f15ab0faaba4fa87b8a5775a981dfc0"
+    },
+    {
+      "path": "RELEASE_MANIFEST_TITAN.json",
+      "size_bytes": 12820,
+      "sha256": "d1a1af38223130219dc682882d8cbc430e95a6b6c67ec196b6ea079e8a089e3d"
+    },
+    {
+      "path": "SECURITY_APEX.md",
+      "size_bytes": 2139,
+      "sha256": "0c8103d6f732c656a8d3a72b797d746746d77ade7e0c04bd7add7fb7435c5a2d"
+    },
+    {
+      "path": "SECURITY_ECLIPSE.md",
+      "size_bytes": 3082,
+      "sha256": "8c800559aa58ccd9596b340de7b356834b72d1cbc0a7812a71496fdf6a1a12dc"
+    },
+    {
+      "path": "SECURITY_HORIZON.md",
+      "size_bytes": 3014,
+      "sha256": "c2f4c8d88e6b874bcb60964a4b6950584f0cddf801132b69d7195e20e77fad63"
+    },
+    {
+      "path": "SECURITY_INFINITY_CORE.md",
+      "size_bytes": 2770,
+      "sha256": "0602ad4786a4ff7fcc23707a72bd8299fc1d47aca902a5f8a04dc1ae1bd8a541"
+    },
+    {
+      "path": "SECURITY_NEBULA.md",
+      "size_bytes": 3256,
+      "sha256": "12eff1a793697f60dbe8b54b60a7bfed7e29ff73a404cb1019f77077065a6b47"
+    },
+    {
+      "path": "SECURITY_OMEGA_PRIME.md",
+      "size_bytes": 2232,
+      "sha256": "5ad30f61f3aadf7335513d537a4d40e7ab2e49daae59a285b7923851600e2d21"
+    },
+    {
+      "path": "SECURITY_SINGULARITY.md",
+      "size_bytes": 2507,
+      "sha256": "30f6b42ce302e89fca8e388bd045b49a9813103f338fc82a0682e6ef91310d1e"
+    },
+    {
+      "path": "SECURITY_TITAN.md",
+      "size_bytes": 3206,
+      "sha256": "6774f9684d91402a96f49b921d856b1cc80e0863c250ba7dcfd50f7955e95850"
+    },
+    {
+      "path": "SETUP_WINDOWS.bat",
+      "size_bytes": 2052,
+      "sha256": "f073f594c398ee7dfbf6f0a0fd27788b08960be3366bfc211c8af7ada71f6f64"
+    },
+    {
+      "path": "SINGULARITY_AEGIS_PREVIEW.png",
+      "size_bytes": 865439,
+      "sha256": "0e0f3a1d48fc55dae8b3f028333b54c7fe6b5f830947ebb9d634da169594f6d8"
+    },
+    {
+      "path": "SINGULARITY_CORE_PREVIEW.png",
+      "size_bytes": 1337829,
+      "sha256": "a329b5453b0bc2f12403724531feae7caaadcdccaf0ac13780d6e1225b62e7ca"
+    },
+    {
+      "path": "SINGULARITY_FORGE_PREVIEW.png",
+      "size_bytes": 978683,
+      "sha256": "7272e6b840d115162a7df7c2c122a6bb8af88a6818eac9ada88d645a72a544b6"
+    },
+    {
+      "path": "START_JARVIS.bat",
+      "size_bytes": 731,
+      "sha256": "4046d7fb6e7d03e32060baed062a006e53c2f014ecddd0d1f2da2e0154491f98"
+    },
+    {
+      "path": "TITAN_COMMAND_PREVIEW.png",
+      "size_bytes": 729891,
+      "sha256": "0be7fdb3dac879dc6e2db7db3f6e1e144bc82a8bca2555c0a6685c2ba96e5c46"
+    },
+    {
+      "path": "TITAN_DEVELOPER_PREVIEW.png",
+      "size_bytes": 496565,
+      "sha256": "b8b939a8ae6f15e8b83294984c84c1d538d3ccf5128eb6fd35c8abcf4fc86cab"
+    },
+    {
+      "path": "VALIDATION_APEX.md",
+      "size_bytes": 2448,
+      "sha256": "b8e4f5620b1d2edfa56c89397808232c70325ebae10181bf60e3f39f3c0b4744"
+    },
+    {
+      "path": "VALIDATION_COSMOS.md",
+      "size_bytes": 3190,
+      "sha256": "46a2f7f94ff1e5291f38c6a55d9f42deb387be38a315ee8271d3f238f7f77926"
+    },
+    {
+      "path": "VALIDATION_ECLIPSE.md",
+      "size_bytes": 3858,
+      "sha256": "e1b4293616b9f9777cb45c14258fd115063e5aae59e404ff7e1339fc7b06ec0b"
+    },
+    {
+      "path": "VALIDATION_FACULTY_SHOWCASE.md",
+      "size_bytes": 1793,
+      "sha256": "1b4f5a54f454fc4ee463f9e12ba736016dadf697eb1e8435338270c8c57b2ac6"
+    },
+    {
+      "path": "VALIDATION_HORIZON.md",
+      "size_bytes": 4295,
+      "sha256": "688f3b795e7e0b5d8d7bc45a7b636969e4b81e983331963e152e6b21d09ddc8e"
+    },
+    {
+      "path": "VALIDATION_INFINITY.md",
+      "size_bytes": 775,
+      "sha256": "636eedb32cb6b30a45e212836bc66fa3978c9a9755f7a4d94010ecf3311665e7"
+    },
+    {
+      "path": "VALIDATION_INFINITY_CORE.md",
+      "size_bytes": 3780,
+      "sha256": "1249a4fefcf22c52e87af57df05bab0c7d1be84b79f3f56eb8f2b8e3031a1961"
+    },
+    {
+      "path": "VALIDATION_NEBULA.md",
+      "size_bytes": 2740,
+      "sha256": "3ca0d3e5c7f46100b413a070bd9249a8ce9f313ab5ff9fcb829395e1f884e515"
+    },
+    {
+      "path": "VALIDATION_OMEGA_PRIME.md",
+      "size_bytes": 4535,
+      "sha256": "a48dcfa5e58f4629392848430dd2ec999110400c2ad0763866f29c3682c8c802"
+    },
+    {
+      "path": "VALIDATION_QUANTUM.md",
+      "size_bytes": 4325,
+      "sha256": "98347e94c8bd932fbc321f9753c7ac3466f9d9f6a5e5c13806ab0f1841d3c68a"
+    },
+    {
+      "path": "VALIDATION_REPORT.md",
+      "size_bytes": 2485,
+      "sha256": "80ed5b22281a38da1dc4860bafbc6c48b056b054041e2cdcf8844f50aeb185b3"
+    },
+    {
+      "path": "VALIDATION_SINGULARITY.md",
+      "size_bytes": 2480,
+      "sha256": "5213038775f363a0c56c11745dedc06be3fe00893bd9d12fb3b0f1ec0429a2d3"
+    },
+    {
+      "path": "VALIDATION_TITAN.md",
+      "size_bytes": 1310,
+      "sha256": "aadd6a3529e2fae921867674128f2e216460cd19ba5d3aa178acda40d52470e6"
+    },
+    {
+      "path": "backend/__init__.py",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "backend/agent.py",
+      "size_bytes": 21337,
+      "sha256": "052dc551b353796cfb1c750f69168bfc3d2ca56b93121951e7f697b21f90a729"
+    },
+    {
+      "path": "backend/automation.py",
+      "size_bytes": 6760,
+      "sha256": "c1fac684da7bb31f9a69e9ecfcb119c831507175c610b3e32f97bf0bfda6e996"
+    },
+    {
+      "path": "backend/main.py",
+      "size_bytes": 19805,
+      "sha256": "f816aec2e0f6fe064e90cdaf69d950e93a0c72112d8ceaf444b63ab99f71c51d"
+    },
+    {
+      "path": "backend/memory.py",
+      "size_bytes": 11181,
+      "sha256": "a31f5ef1a750975cb0f7a28c8f5878feea8b56b80eac9f735ee55a35d32047b4"
+    },
+    {
+      "path": "backend/models.py",
+      "size_bytes": 2094,
+      "sha256": "d8ae23557516c50257a9b9e0dbc865ad9e74097479d3b9aa084f22036f361589"
+    },
+    {
+      "path": "backend/nexus_apex.py",
+      "size_bytes": 29620,
+      "sha256": "4eb00cbe763ea820e21080af05e76f7c1f4c13e4067d2bfbe62ed7dfa70b1a08"
+    },
+    {
+      "path": "backend/nexus_apex_routes.py",
+      "size_bytes": 6459,
+      "sha256": "fe11833bc7d49ad834e00e46af78e484fa9a9b33a3bfe90d01d6edeb63f23957"
+    },
+    {
+      "path": "backend/nexus_cosmos.py",
+      "size_bytes": 34751,
+      "sha256": "a116ee5d3af8351cb6d64fe9fc1e06a2ec42a8fe8469536f8e74e661b1268306"
+    },
+    {
+      "path": "backend/nexus_cosmos_routes.py",
+      "size_bytes": 7027,
+      "sha256": "85a928a0d950d6bab9ce254142987ba9c4b77a1c62b888b954b62e517fac0c45"
+    },
+    {
+      "path": "backend/nexus_eclipse.py",
+      "size_bytes": 24970,
+      "sha256": "9bb50d95a6db59fd0b4fbe640f3cad43baef1a1d69bca786d87dafed685e0779"
+    },
+    {
+      "path": "backend/nexus_eclipse_routes.py",
+      "size_bytes": 5857,
+      "sha256": "e072bf46faa622ce7a828f23890d13a27f6e1ac04f7b8a7ff042d8ad26e925e9"
+    },
+    {
+      "path": "backend/nexus_horizon.py",
+      "size_bytes": 34071,
+      "sha256": "e3204a996e683bc09055bd1a32e151bd61e4783ccba4430460dce0ba88be5469"
+    },
+    {
+      "path": "backend/nexus_horizon_routes.py",
+      "size_bytes": 6276,
+      "sha256": "082e7cbbf234ca11d8dfbb8e1df654d149b32d39e56975c1e0c6caae3182e318"
+    },
+    {
+      "path": "backend/nexus_infinity.py",
+      "size_bytes": 15990,
+      "sha256": "2b2c5d5e51fa32c5366d919a18125d884f7ac83b4266a503d61e10c00e6a9905"
+    },
+    {
+      "path": "backend/nexus_infinity_core.py",
+      "size_bytes": 28992,
+      "sha256": "905db2ca7d541e584295169038c689ef403695a574e922f81b7c46c61bfa6e16"
+    },
+    {
+      "path": "backend/nexus_infinity_core_routes.py",
+      "size_bytes": 7094,
+      "sha256": "a511c4f4fbaf9a8f0fa081c1fce4e8960877e49cf374942e29fd52da119609c2"
+    },
+    {
+      "path": "backend/nexus_infinity_routes.py",
+      "size_bytes": 4890,
+      "sha256": "93a00a37ae23ac5e1adb42f437aef6acb790110544021bf5b363937b52181fe0"
+    },
+    {
+      "path": "backend/nexus_nebula.py",
+      "size_bytes": 32963,
+      "sha256": "191f3e7a61fc0b5bad5dfa45ac43ae1bc8972b9f680389124de3274b8bcc5725"
+    },
+    {
+      "path": "backend/nexus_nebula_routes.py",
+      "size_bytes": 5940,
+      "sha256": "30a71af931e910e0f3632ec8a171e5051ac20d9a7a44005da0be11f3f8c5f99c"
+    },
+    {
+      "path": "backend/nexus_omega.py",
+      "size_bytes": 6040,
+      "sha256": "35a851221ff8a2d46d94315519004e37b76c6f0519fb9086aeecd991777ebde9"
+    },
+    {
+      "path": "backend/nexus_omega_routes.py",
+      "size_bytes": 1999,
+      "sha256": "99f3fa195078995b7ec4bde7e5eee47b97050ba19b7b0c590f42ac67317b672d"
+    },
+    {
+      "path": "backend/nexus_phone.py",
+      "size_bytes": 9611,
+      "sha256": "9a2d9b69c0fcdf02db48e57e217ac34b96d642c2e5b41ce0b1fe57893807ccca"
+    },
+    {
+      "path": "backend/nexus_prime.py",
+      "size_bytes": 31682,
+      "sha256": "68c6b54388881ad72c78bf4c2c902ca437354b0a808763bb54a3bd64d46fb81c"
+    },
+    {
+      "path": "backend/nexus_prime_routes.py",
+      "size_bytes": 6536,
+      "sha256": "05386bd0dcefaf47f50699b7990db978986a62f896466caa8fea6767f8b1bfe4"
+    },
+    {
+      "path": "backend/nexus_quantum.py",
+      "size_bytes": 33244,
+      "sha256": "064bbce3fc95fa1ba05b22861e1cf8b489423bc795be6f62a5201cda77c16210"
+    },
+    {
+      "path": "backend/nexus_quantum_routes.py",
+      "size_bytes": 6531,
+      "sha256": "6234e2bf4ae45e7fa4f1ba23224df049043cd74d4797aed15a040105f52116e9"
+    },
+    {
+      "path": "backend/nexus_routes.py",
+      "size_bytes": 7175,
+      "sha256": "3b7e0f5658596f2446ab2dc94c0b6c18e2fde2ccc1f4d3985a952d202d73d7c2"
+    },
+    {
+      "path": "backend/nexus_services.py",
+      "size_bytes": 18025,
+      "sha256": "f4812195d2e306f65ebdd4685a16084d4e4d42d7f0c0e4b81fa0c60ab02e5231"
+    },
+    {
+      "path": "backend/nexus_singularity.py",
+      "size_bytes": 26409,
+      "sha256": "c5b5e8a07976b0b9c7372129f750ffb18bc168c4a8579710b9c1e2c454b8080f"
+    },
+    {
+      "path": "backend/nexus_singularity_routes.py",
+      "size_bytes": 5413,
+      "sha256": "8ec9f3de74223a2896e17a99b23f5eeda274d7c51a6bada216a2d7c7f423d037"
+    },
+    {
+      "path": "backend/nexus_titan.py",
+      "size_bytes": 29548,
+      "sha256": "93822cd2becaa44f38a3728e65be78ccc39444f0b9ad6c58316c0e755a6e65bd"
+    },
+    {
+      "path": "backend/nexus_titan_routes.py",
+      "size_bytes": 7047,
+      "sha256": "c18e115d2e2400f8d4c23fc9c61a0522ea86824a2da94edac4e806b165534ce8"
+    },
+    {
+      "path": "backend/nexus_vision.py",
+      "size_bytes": 4483,
+      "sha256": "f971979363d42bf0bef74f99739739cd058fc88e25d4e97ab75674bdf7ca21aa"
+    },
+    {
+      "path": "backend/showcase_routes.py",
+      "size_bytes": 4312,
+      "sha256": "df8426b699ae600422e2abf9ca5b752886b0820e910272bb08606d5c970dd53f"
+    },
+    {
+      "path": "backend/test_memory.py",
+      "size_bytes": 1346,
+      "sha256": "2978920b9247f6e6f91a3b76e9b6349c18ec8aa3e356c52c2813750b6ec08bcc"
+    },
+    {
+      "path": "backend/tools.py",
+      "size_bytes": 2085,
+      "sha256": "4c43517422a38adad229350120f0cf372fce6af96e05bff382a56c28b9eac0f6"
+    },
+    {
+      "path": "desktop/annotate.html",
+      "size_bytes": 1551,
+      "sha256": "9136602e2b0066d5f6322337922e096816132b1c7cb44299b3ab8f409b176d13"
+    },
+    {
+      "path": "desktop/annotation.js",
+      "size_bytes": 1431,
+      "sha256": "af8907bf56ba7b912404cdc08e4c6cd1be5d8f0b19efde86fe803c64e4de0fb9"
+    },
+    {
+      "path": "desktop/apex-ui.js",
+      "size_bytes": 13183,
+      "sha256": "9fbc7963dae5b513c20bdbe1390616101d031dbaab4aeb010b3bb0eb58d26cff"
+    },
+    {
+      "path": "desktop/apex.css",
+      "size_bytes": 7459,
+      "sha256": "2e5dae9ffe5fb9b453953f927736f10f48d7bdd0052e7ad15e1bc3d85b1d28a9"
+    },
+    {
+      "path": "desktop/cosmos-ui.js",
+      "size_bytes": 19848,
+      "sha256": "00f6ae267edc52ad2acf4a73a6cf669056179ff70309e7da8f474bd39c642ccd"
+    },
+    {
+      "path": "desktop/cosmos.css",
+      "size_bytes": 7778,
+      "sha256": "5fa20310d979fe1a39f252090b8d6f9807a2b3dee65a2f08fb092f9ca6271396"
+    },
+    {
+      "path": "desktop/eclipse-tray.png",
+      "size_bytes": 585,
+      "sha256": "46ab111ac35f441233ae02687d1642a9cf037d7ee7b9bafc81e4db7c248e0cf4"
+    },
+    {
+      "path": "desktop/eclipse-ui.js",
+      "size_bytes": 14284,
+      "sha256": "10bf6ed44bf47251cabfe7a559647c7cbc34f941d7c71eccd8dc09ad6da2c714"
+    },
+    {
+      "path": "desktop/eclipse.css",
+      "size_bytes": 7818,
+      "sha256": "7d347510e63e00c182c60f20cf87251441dafb3d4d19cbc7ffb847482e0ea3fa"
+    },
+    {
+      "path": "desktop/feature-catalog.json",
+      "size_bytes": 216666,
+      "sha256": "52480c0d5f1e9e2b60ecf993990b9c88db4d06dcab9278ec24e654f09596bf1a"
+    },
+    {
+      "path": "desktop/feature-showcase.css",
+      "size_bytes": 5537,
+      "sha256": "331e9ad87c1b95654045c89eb1cfcde21a098c955ba657678eaf4a3fdea83ddb"
+    },
+    {
+      "path": "desktop/feature-showcase.js",
+      "size_bytes": 7519,
+      "sha256": "fa9465e50d86bfe0ab68855f4686ccb88fe9e14d13386c537ec5f505284e7189"
+    },
+    {
+      "path": "desktop/horizon-ui.js",
+      "size_bytes": 18322,
+      "sha256": "167b65fa5b239095f05254790f2ca2b7223dbcce4699f9d05d39aee96522b455"
+    },
+    {
+      "path": "desktop/horizon.css",
+      "size_bytes": 7383,
+      "sha256": "f1da377a52ca876c69900d9450473060fce17b0358e6cc6bafba721c8a0ddb83"
+    },
+    {
+      "path": "desktop/hud.js",
+      "size_bytes": 14856,
+      "sha256": "ff06362a36d396b49dd504f903309b3ac6201a2a6ed3e339647c7241de7f6306"
+    },
+    {
+      "path": "desktop/index.html",
+      "size_bytes": 228819,
+      "sha256": "8543aafce36f1c3634835bd762d25920dd8955559673f6058bda07e30e45d3b1"
+    },
+    {
+      "path": "desktop/infinity-3d.js",
+      "size_bytes": 8317,
+      "sha256": "6b615fca93f6a281b79f5f44e3545708b5639360d6c56abb362dfd593e801de3"
+    },
+    {
+      "path": "desktop/infinity-core-ui.js",
+      "size_bytes": 13416,
+      "sha256": "47f8b73a80f1c4fdf2712849ed1f025bec52dbbedf344f4e9ffeab9d80f3ff3b"
+    },
+    {
+      "path": "desktop/infinity-core-views.html",
+      "size_bytes": 17590,
+      "sha256": "3a6a853d2870d473a85d6d9e5cb48ecbc54b98ab01936fb67363467a9ac56c27"
+    },
+    {
+      "path": "desktop/infinity-core.css",
+      "size_bytes": 4683,
+      "sha256": "3c236f028fe1422f1ce21d185e32b472d425a8c4eba64ee438e69e9398d017bc"
+    },
+    {
+      "path": "desktop/infinity-ui.js",
+      "size_bytes": 26925,
+      "sha256": "c3c9ad5fe3d2fd2c60d6b8bcc785db073f936221b26de00af161cdef6b7097b5"
+    },
+    {
+      "path": "desktop/main.js",
+      "size_bytes": 11132,
+      "sha256": "a00434605773889e4cd685eb71b2078b59bd553e5d8d08c45141cae65a5d75f1"
+    },
+    {
+      "path": "desktop/nebula-ui.js",
+      "size_bytes": 13880,
+      "sha256": "dc16eca2fa2b95fdd6d36e23c132d9fb81827cc663ca987809a9e79691476c28"
+    },
+    {
+      "path": "desktop/nebula.css",
+      "size_bytes": 5546,
+      "sha256": "21d474b36acfe34f5d80456c4ba57ddc64aef193b0822f8f728618240ea99780"
+    },
+    {
+      "path": "desktop/nexus-ui.js",
+      "size_bytes": 20157,
+      "sha256": "06e9e02d84c607adb3b7c42e9b8a3006a6e6029b9309797c4a56b90e750218f6"
+    },
+    {
+      "path": "desktop/omega-ui.js",
+      "size_bytes": 16079,
+      "sha256": "47cc42382d39232c4efcf558e41201bf788ed491f3058cd24d10ea5bd05a7b75"
+    },
+    {
+      "path": "desktop/overlay.html",
+      "size_bytes": 2666,
+      "sha256": "607121789445201dfa251669a1563947f543fdd5f7066b35a7ed035c02180db7"
+    },
+    {
+      "path": "desktop/overlay.js",
+      "size_bytes": 484,
+      "sha256": "faa870b6cb28d24b2f491a7f82e64a4a98b5d4dca221677dcc69817258898e40"
+    },
+    {
+      "path": "desktop/package-lock.json",
+      "size_bytes": 30517,
+      "sha256": "36cbf36b47693a2b83836ced27ac6e186055d41ddec4b5f7c38a583e8fea920f"
+    },
+    {
+      "path": "desktop/package.json",
+      "size_bytes": 275,
+      "sha256": "4fb916992017c36d2bfad5ef263da1d17d597b87dc8f01268e341402bb928496"
+    },
+    {
+      "path": "desktop/preload.cjs",
+      "size_bytes": 1462,
+      "sha256": "75137cfaba165204714311382f51a58e32d216ea85abd085edf37c6679a3bcf1"
+    },
+    {
+      "path": "desktop/preload.js",
+      "size_bytes": 745,
+      "sha256": "e719f7a508ee593ebf7b58f07430566ed944853d55c78613ee13295891ca2a2a"
+    },
+    {
+      "path": "desktop/prime-ui.js",
+      "size_bytes": 17797,
+      "sha256": "cdcea2bfdf0d0dcf1ad81d775aa72689fcf124cc7b2d1e8cc20d6a61baf04114"
+    },
+    {
+      "path": "desktop/prime.css",
+      "size_bytes": 6531,
+      "sha256": "3aaa05ba33d39b9916adf2b3c2d6de458e85ceb4ce9b31621af311bef0825025"
+    },
+    {
+      "path": "desktop/quantum-ui.js",
+      "size_bytes": 20635,
+      "sha256": "f8b8d84a9c676b7890b2c039a128940b5872edb3631d12cf3d23945ee5c64672"
+    },
+    {
+      "path": "desktop/quantum.css",
+      "size_bytes": 8057,
+      "sha256": "6ab415f482b9e9e2dccc1f5279e221f26022af6a268c826366b416e187caf38c"
+    },
+    {
+      "path": "desktop/renderer.js",
+      "size_bytes": 20972,
+      "sha256": "50413e48c88056fac732942ad674cf0ce0b29312bde877ff4f25a87028d7ca5a"
+    },
+    {
+      "path": "desktop/singularity-ui.js",
+      "size_bytes": 23078,
+      "sha256": "601884a68f5afb0507aafbb708353907c9e749835a017f6a207da22e537698a0"
+    },
+    {
+      "path": "desktop/singularity.css",
+      "size_bytes": 11442,
+      "sha256": "6faacc4a15f892e28caf18350afc2c399a4f08a183e0298e353904a4e3641f7f"
+    },
+    {
+      "path": "desktop/styles.css",
+      "size_bytes": 45891,
+      "sha256": "718c4ee2b19eee4c51ccb662fb6932c69aacd0f0d96afec1b5e9085750d68472"
+    },
+    {
+      "path": "desktop/titan-ui.js",
+      "size_bytes": 17204,
+      "sha256": "f59751f8cd6590bfa25a70e3db67e863facffc572ded1c47de76afc25e976d63"
+    },
+    {
+      "path": "desktop/titan.css",
+      "size_bytes": 9426,
+      "sha256": "ed3fd236edaea2bb74a651a263faea948dece1c6e8dcfb04e5177aade9f7ec28"
+    },
+    {
+      "path": "extensions/morning_focus.json",
+      "size_bytes": 241,
+      "sha256": "9efad2e2a376e90e6856d4fa22b277fe5d4e2c76e9f5f852c2582eeb052787ed"
+    },
+    {
+      "path": "integrations/cli/jarvis_titan_cli.py",
+      "size_bytes": 1752,
+      "sha256": "b9a992af2aa7d303268cb1cd92d43f59168b3da596259583dbd09c0f074918af"
+    },
+    {
+      "path": "integrations/vscode-jarvis/extension.cjs",
+      "size_bytes": 5105,
+      "sha256": "fa5265d79e9e3348e9e8f4f0a045f9450cd6f4c3b55fb79f7950828814a96f9e"
+    },
+    {
+      "path": "integrations/vscode-jarvis/package.json",
+      "size_bytes": 1399,
+      "sha256": "2e7ec2f953a18e033d0cf9c566793a191150c0621a2e8ba0a28a3a050a9af7a2"
+    },
+    {
+      "path": "jarvis.env.example",
+      "size_bytes": 1006,
+      "sha256": "375f3c30e6c7fb15f002c9c39f21ab9c78d757bd007336d2eae1427c6226db77"
+    },
+    {
+      "path": "models/vosk-model-small-en-us-0.15/README",
+      "size_bytes": 199,
+      "sha256": "c0cf286e4f7783306c5f6469b37db69228fb16803b03cae661edb2d7bba64ebb"
+    },
+    {
+      "path": "models/vosk-model-small-en-us-0.15/am/final.mdl",
+      "size_bytes": 15962575,
+      "sha256": "75370a0137f9daf8f469dedd7daa4513ae7a621f03240c6e512e2b50b656a7b6"
+    },
+    {
+      "path": "models/vosk-model-small-en-us-0.15/conf/mfcc.conf",
+      "size_bytes": 131,
+      "sha256": "1e2228006d01d805ad1c267fee9f79709ca87ac51bd82b0e3f5c69ba543f0fc4"
+    },
+    {
+      "path": "models/vosk-model-small-en-us-0.15/conf/model.conf",
+      "size_bytes": 290,
+      "sha256": "8f14cb1eeb07c762c371db648c6be688d347236155ca0f64fb13b6567a8ce81f"
+    },
+    {
+      "path": "models/vosk-model-small-en-us-0.15/graph/Gr.fst",
+      "size_bytes": 24013795,
+      "sha256": "023c8b7e30704a9e37765c635c252e608a02f361235bf94abdcf2a5225d85b20"
+    },
+    {
+      "path": "models/vosk-model-small-en-us-0.15/graph/HCLr.fst",
+      "size_bytes": 22416994,
+      "sha256": "5caafba3081e1646545ac6bff0dd7a318e53dcbdc86f237909ce1d2ac1293d34"
+    },
+    {
+      "path": "models/vosk-model-small-en-us-0.15/graph/disambig_tid.int",
+      "size_bytes": 102,
+      "sha256": "9ad87cc166d0998f08f758f47a6223a120dfffcbee805c4849c3aa5e6bb3c0fc"
+    },
+    {
+      "path": "models/vosk-model-small-en-us-0.15/graph/phones/word_boundary.int",
+      "size_bytes": 1761,
+      "sha256": "da199d9c991e0e84681ddbb34627b915b26302d50a8fdaa23c51e2bc3a50b5c3"
+    },
+    {
+      "path": "models/vosk-model-small-en-us-0.15/ivector/final.dubm",
+      "size_bytes": 168048,
+      "sha256": "8c5d7dd69d2122313baaf19f61f35dd3fa18b70c62ac0687e311e1c46e6daca7"
+    },
+    {
+      "path": "models/vosk-model-small-en-us-0.15/ivector/final.ie",
+      "size_bytes": 8288887,
+      "sha256": "3f37faf90c375b9e4740b569398b5829ed9cc07d19be6d441f72c3b71d7efcc6"
+    },
+    {
+      "path": "models/vosk-model-small-en-us-0.15/ivector/final.mat",
+      "size_bytes": 44975,
+      "sha256": "ddd83586dc5f928cda8738b922c85ffe38fc789cb5f9151a712ca12f37265382"
+    },
+    {
+      "path": "models/vosk-model-small-en-us-0.15/ivector/global_cmvn.stats",
+      "size_bytes": 1080,
+      "sha256": "33be09afcc80059847a275c3d043b51f1ab954c7c2438ddbbf4745e8ba144ff9"
+    },
+    {
+      "path": "models/vosk-model-small-en-us-0.15/ivector/online_cmvn.conf",
+      "size_bytes": 95,
+      "sha256": "a2f3571754b64297cb7efb2e7ca3df61995c5a45fcbb97188f90613552bb2dfe"
+    },
+    {
+      "path": "models/vosk-model-small-en-us-0.15/ivector/splice.conf",
+      "size_bytes": 35,
+      "sha256": "9f0c5f7c82d18eaf25d8bce470efa9f7741f88411fe428774bc0a9bb69a24756"
+    },
+    {
+      "path": "requirements.txt",
+      "size_bytes": 302,
+      "sha256": "8c953915120b5ee6c1f4f45ff7862c0d0bbe5288e6ab87bec3318fb4a6ec6472"
+    },
+    {
+      "path": "skills/productive_start.json",
+      "size_bytes": 281,
+      "sha256": "3c5ab1e4605364fae72ea9281dac364c9491a58241b9db74475ef6401d094c7e"
+    },
+    {
+      "path": "skills/research_launch.json",
+      "size_bytes": 190,
+      "sha256": "45ab75cf877caf764cec216fa196d157afaf814bf80e25437baaa1710c9f31b2"
+    },
+    {
+      "path": "tests/test_apex_browser.py",
+      "size_bytes": 2785,
+      "sha256": "a10232a00ab876e388bb60cad3e7f05227c037175976a21e2597759e82261804"
+    },
+    {
+      "path": "tests/test_apex_smoke.py",
+      "size_bytes": 6926,
+      "sha256": "d938b9f4278a93821fcbce80cb8e78a0cea32611e7486e4066d23f07971318b5"
+    },
+    {
+      "path": "tests/test_apex_ui.py",
+      "size_bytes": 1529,
+      "sha256": "5ba270f37ac6f675b2682fc207d61b2b3fddde8a4a33bcdd33f745ebe40d3f82"
+    },
+    {
+      "path": "tests/test_cosmos_smoke.py",
+      "size_bytes": 8676,
+      "sha256": "8e996a3ed642b7e69be945fe5b2b8ea8d8e0d8172ddd1f9ceafeb81b0572c7f1"
+    },
+    {
+      "path": "tests/test_cosmos_structure.py",
+      "size_bytes": 1662,
+      "sha256": "2cdc65f4ae6717f11f00d63fcf20745e43527f3394569061007b3902f9bbb93e"
+    },
+    {
+      "path": "tests/test_eclipse_browser.py",
+      "size_bytes": 3636,
+      "sha256": "b1fee93408db75842a5e61a0047c550156176cc67093c8fb5dd2cd9175e251c7"
+    },
+    {
+      "path": "tests/test_eclipse_smoke.py",
+      "size_bytes": 6953,
+      "sha256": "927dcea2a674024e3c076372ed073970592b5974236099df4e9b9995226bc93a"
+    },
+    {
+      "path": "tests/test_eclipse_ui.py",
+      "size_bytes": 1678,
+      "sha256": "f816116a595552ef0ecdc130576eb426ebbcfae14c76e3467eb0342a329bd252"
+    },
+    {
+      "path": "tests/test_horizon_browser.py",
+      "size_bytes": 3617,
+      "sha256": "f57f8a286c9ba6ee64acdba229c23a407a5b76ef5dd362499f33b03d52ae6bf1"
+    },
+    {
+      "path": "tests/test_horizon_network_mock.py",
+      "size_bytes": 2758,
+      "sha256": "900c8707d3a744c5c425105860c5fcb8f76396cc2718d7eb1b08a95ba1741738"
+    },
+    {
+      "path": "tests/test_horizon_smoke.py",
+      "size_bytes": 7923,
+      "sha256": "ce2fcb88d2f4524b9f49577244edbff550553b9a5574d27c0dde6de830497fd4"
+    },
+    {
+      "path": "tests/test_horizon_ui.py",
+      "size_bytes": 1608,
+      "sha256": "e95900991d497105644ae8c839dee3e6e14dac4912f9a1d07bd1b96349a0f49d"
+    },
+    {
+      "path": "tests/test_infinity_core_browser.py",
+      "size_bytes": 3996,
+      "sha256": "0fb6396b6c6ac0736bd98f6e89ca3968a31b85bb0cee35faf0c64ccbc21b82cf"
+    },
+    {
+      "path": "tests/test_infinity_core_smoke.py",
+      "size_bytes": 6945,
+      "sha256": "45e31263d06ce0456ce5135943fdca67d989c9dd4ae318d4de63cc1ff9fb9809"
+    },
+    {
+      "path": "tests/test_infinity_core_ui.py",
+      "size_bytes": 1409,
+      "sha256": "810901e72134e6b2e40ba1e89d7eb4f03af27b46c69738eba818959100007397"
+    },
+    {
+      "path": "tests/test_nebula_browser.py",
+      "size_bytes": 3674,
+      "sha256": "bb4bc3632f1bbca36e722084fc5b76a647573e0a40e06e182ed693c3f0294e8e"
+    },
+    {
+      "path": "tests/test_nebula_smoke.py",
+      "size_bytes": 8236,
+      "sha256": "f27549a41effb8e2f4bd655e80d2b08e7a99ba3a247697b4acc5df48549dc40b"
+    },
+    {
+      "path": "tests/test_nebula_ui.py",
+      "size_bytes": 1385,
+      "sha256": "c4b13da9d39b21b06cbff176e22c45e6e861bdd1acb61d18acaa04eab47c6244"
+    },
+    {
+      "path": "tests/test_prime_smoke.py",
+      "size_bytes": 9902,
+      "sha256": "fda2fc35fd45724d73c14268e17c72ccf22f631537b37ff4ef14c085af0078e6"
+    },
+    {
+      "path": "tests/test_prime_ui.py",
+      "size_bytes": 6204,
+      "sha256": "ceb1994579d87635aa341d001281d72a0fdf49f1fd1304de2ea433ec3a3b3fad"
+    },
+    {
+      "path": "tests/test_quantum_extended.py",
+      "size_bytes": 3575,
+      "sha256": "dfdf7bae3f8389044632b690a06b902800ab6c04873ef5893835b09b21716017"
+    },
+    {
+      "path": "tests/test_quantum_smoke.py",
+      "size_bytes": 5917,
+      "sha256": "99395e300f8c04eb1e7d8c2121fc989a2d2b8c7e308985dce07dd71606a71ddd"
+    },
+    {
+      "path": "tests/test_quantum_structure.py",
+      "size_bytes": 1555,
+      "sha256": "ae244f3d3fd07691b0f38791780c119c26d9dd8f66001c8a63df092c8cbef4b4"
+    },
+    {
+      "path": "tests/test_showcase_browser.py",
+      "size_bytes": 3103,
+      "sha256": "9f8a753c310c54d61e96341c77e5c181706cf51acdae9f29e2420517fca2393e"
+    },
+    {
+      "path": "tests/test_showcase_smoke.py",
+      "size_bytes": 2457,
+      "sha256": "7b7e36a2beb321d73f3f88ad53a7722f5ac15574c842860e7a04a922f1f4c677"
+    },
+    {
+      "path": "tests/test_singularity_smoke.py",
+      "size_bytes": 7032,
+      "sha256": "8207d60615b6be2700703b915d0de1f9bd0162cb461fcb43d9ea09204f53054b"
+    },
+    {
+      "path": "tests/test_titan_browser.py",
+      "size_bytes": 3969,
+      "sha256": "80a13bf5277060cac8204728f094864638489e6d97df6a3acc11f96970d5dec9"
+    },
+    {
+      "path": "tests/test_titan_smoke.py",
+      "size_bytes": 7495,
+      "sha256": "07042f2ff5b31235bd12e02498e2cd920c7f4217a120e028656bacafac4742bd"
+    },
+    {
+      "path": "tests/test_titan_ui.py",
+      "size_bytes": 1492,
+      "sha256": "cabb44c2ebb84c51f27ae18566950c1023ebed711911bfb5d44d95cbca5460f6"
+    },
+    {
+      "path": "tests/v6_reg_test_nexus_advanced.py",
+      "size_bytes": 4086,
+      "sha256": "6c377d6b0dbbc2ebebf890ffb8bbdd6d6bf6d1608ba4cd3daf3388ac98d9fd85"
+    },
+    {
+      "path": "tests/v6_reg_test_nexus_infinity_api.py",
+      "size_bytes": 5150,
+      "sha256": "512307c359304bbcd54b1c59fe90859b1a378d8cffe5c985d2db73d949d82047"
+    },
+    {
+      "path": "tests/v6_reg_test_nexus_omega.py",
+      "size_bytes": 2901,
+      "sha256": "530e57f43661e02fa2d3fcd1c0d9c3bddcc5e1c186dde42bf8f28dbaa8cf40ec"
+    },
+    {
+      "path": "tests/v6_reg_test_nexus_ultimate.py",
+      "size_bytes": 2727,
+      "sha256": "f04102a2509cb6366b20046f7251917d29e8bac31544ef34e9003960fcbc7986"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Productive Start",
+  "description": "Launch Notepad and Calculator, with a short gap. Runs only after desktop confirmation.",
+  "steps": [
+    {"action":"open_app","app":"notepad"},
+    {"action":"wait","seconds":1},
+    {"action":"open_app","app":"calculator"}
+  ]
+}

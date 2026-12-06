@@ -1,0 +1,2 @@
+# OCR scanned PDF rasterization; Tesseract executable separately installed.
+PyMuPDF>=1.24,<2

@@ -1,0 +1,14 @@
+/* JARVIS Integration Completion 15.3 */
+.completion-plus-block{margin-top:18px;border:1px solid rgba(45,199,241,.35);border-radius:20px;padding:22px;background:linear-gradient(155deg,rgba(7,35,52,.9),rgba(5,17,36,.92))}
+.completion-plus-block h3{margin:0 0 8px;color:#bbf7ff;font-size:1.22rem;letter-spacing:.04em}
+.completion-plus-block p{color:#a4c6d8;line-height:1.55;max-width:850px}
+.cp3-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;margin-top:16px}
+.cp3-card{padding:18px;border:1px solid rgba(37,175,218,.27);border-radius:16px;background:rgba(3,22,42,.66);min-width:0}
+.cp3-card label{display:block;font-size:.8rem;margin:10px 0 4px;color:#bbdbe5}
+.cp3-card input,.cp3-card select{display:block;width:100%;max-width:100%;padding:11px;box-sizing:border-box;background:#07192b;border:1px solid #245874;border-radius:9px;color:#effbff;font:inherit}
+.cp3-card input[type=checkbox]{width:auto;display:inline-block;vertical-align:middle;margin-right:6px}
+.cp3-card button{padding:10px 13px;border-radius:8px;border:1px solid #2cbde6;background:#133c52;color:#c8faff;margin:8px 6px 0 0;cursor:pointer;font-weight:600}
+.cp3-card button:disabled{opacity:.55;cursor:not-allowed}
+.cp3-card pre{font-size:.73rem;white-space:pre-wrap;overflow-wrap:anywhere;max-height:250px;overflow:auto;border-left:2px solid #21c8e3;padding:8px;background:#061729;color:#ccefff}
+.cp3-pill{display:inline-block;background:rgba(33,201,227,.10);border:1px solid rgba(33,201,227,.35);padding:4px 10px;border-radius:100px;font:600 .73rem system-ui;color:#9fefff}
+@media(max-width:600px){.completion-plus-block{padding:12px}.cp3-card{padding:12px}}

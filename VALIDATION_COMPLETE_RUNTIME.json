@@ -1,0 +1,8 @@
+{
+  "release": "17.0",
+  "tests_run": 8,
+  "failures": 0,
+  "errors": 0,
+  "passed": true,
+  "scope": "offline API and security checks; no Windows/hardware claims"
+}

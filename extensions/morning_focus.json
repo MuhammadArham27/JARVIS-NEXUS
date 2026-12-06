@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "name": "Morning Focus Protocol",
+  "description": "A reviewable local morning routine; no actions happen on install or startup.",
+  "steps": [{"action":"open_app","app":"notepad"},{"action":"wait","seconds":1}]
+}

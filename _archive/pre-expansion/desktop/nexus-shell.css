@@ -1,0 +1,30 @@
+/* Reference-inspired cyan HUD. No real-world sensor is simulated. */
+.nxhud{color:#d9f3ff;background:#030a13;border:1px solid #164968;border-radius:12px;padding:12px;box-shadow:inset 0 0 32px #0a436333;margin-bottom:22px}
+.nxhud-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 4px 14px;border-bottom:1px solid #164968;font-size:12px}
+.nxhud-top strong{font-size:22px;letter-spacing:.18em;color:#89e4ff}.nxhud-top small{display:block;font-size:10px;color:#8eafc3}
+.nxhud-grid{display:grid;grid-template-columns:minmax(165px,1fr) minmax(260px,1.8fr) minmax(165px,1fr);gap:10px;padding:12px 0}
+.nxhud-stack{display:flex;flex-direction:column;gap:10px;min-width:0}
+.nxhud-panel{border:1px solid #1b526f;background:linear-gradient(135deg,#0b2130,#07111d);border-radius:7px;padding:10px;min-width:0;box-shadow:inset 0 0 12px #1e6a9422}
+.nxhud-panel h2,.nxhud-panel h3{margin:0 0 8px;font-size:12px;color:#8ee6ff;letter-spacing:.08em;text-transform:uppercase}
+.nxhud-panel p,.nxhud-panel li,.nxhud-panel small{font-size:11px;line-height:1.4;color:#a9c7d9;overflow-wrap:anywhere;margin:5px 0}
+.nxhud-panel ul{padding-left:18px;margin:0 0 8px}
+.nxhud-metric{display:grid;grid-template-columns:1fr auto;gap:4px;font-size:11px;margin:7px 0}.nxhud-metric b{color:#b3e9ff}
+.nxhud meter{width:100%;height:10px;accent-color:#3bc8f2}.nxhud-metric meter{grid-column:1/-1}
+.nxhud button,.nxhud-group{border:1px solid #287398;background:#102d40;color:#d7f4ff;padding:8px;border-radius:4px;font-size:11px}
+.nxhud button:hover,.nxhud-group:hover,.nxhud-group[aria-pressed=true]{background:#164965;border-color:#6ad8ff}
+.nxhud-center{position:relative;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;background:repeating-linear-gradient(0deg,transparent 0 5px,#2acbff07 6px 7px),radial-gradient(ellipse,#0a3049,#07121e 65%)}
+.nxhud-radar{width:min(90%,340px);aspect-ratio:1;position:relative;margin:8px auto;background:linear-gradient(90deg,transparent 49.8%,#329bc944 50%,transparent 50.2%),linear-gradient(0deg,transparent 49.8%,#329bc944 50%,transparent 50.2%);border-radius:50%;border:1px solid #348fc2;box-shadow:0 0 24px #0897dd44}
+.nxhud-ring{position:absolute;border-radius:50%;border:1px solid #48c6ff;box-shadow:inset 0 0 14px #26b4ff33}
+.nxhud-ring.r1{inset:8%;border-style:dashed}.nxhud-ring.r2{inset:21%;border-width:2px}.nxhud-ring.r3{inset:37%;border-style:dotted}
+.nxhud-sweep{position:absolute;inset:0;border-radius:50%;background:conic-gradient(transparent 0 310deg,#17a9f444 359deg,transparent 360deg);animation:nxhud-rotate 9s linear infinite}
+.nxhud-dot{position:absolute;inset:46%;border-radius:50%;background:#8be8ff;box-shadow:0 0 20px #40c5ff}
+@keyframes nxhud-rotate{to{transform:rotate(360deg)}}
+.nxhud-center-cards{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%}.nxhud-center-cards>div{background:#081726;border:1px solid #225575;padding:8px}
+.nxhud-map{height:75px;background:repeating-linear-gradient(45deg,#1c55714a 0 1px,transparent 1px 16px);border:1px dashed #36637d}
+.nxhud-power{margin:auto;width:74px;height:74px;display:grid;place-items:center;border:3px dashed #36637d;border-radius:50%;font-size:26px;color:#a9c7d9}
+.nxhud-dock{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}.nxhud-legacy-heading{font-size:14px;color:#a9c7d9}
+.nxhud-main-nav{display:grid;gap:5px}.nxhud-main-nav button{text-align:left;letter-spacing:.02em;font-weight:600}.nxhud-sub-nav{min-height:0;overflow:auto}.nxhud-sub-nav .nav-link{width:100%;text-align:left;font-size:11px}
+.nxhud-sub-nav [hidden],.sidebar [hidden],.nxhud [hidden]{display:none!important}
+@media(max-width:1100px){.nxhud-grid{grid-template-columns:minmax(140px,1fr) minmax(200px,1.45fr) minmax(140px,1fr)}.nxhud-panel{padding:7px}}
+@media(max-width:900px){.nxhud-grid{grid-template-columns:1fr}.nxhud-dock{grid-template-columns:repeat(2,1fr)}}
+@media(prefers-reduced-motion:reduce){.nxhud *, .nxhud *::before,.nxhud *::after{animation:none!important;transition:none!important}}

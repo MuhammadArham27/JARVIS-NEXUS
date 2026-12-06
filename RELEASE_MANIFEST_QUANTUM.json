@@ -1,0 +1,27 @@
+{
+  "product": "J.A.R.V.I.S. NEXUS QUANTUM",
+  "version": "7.0.0",
+  "built_utc": "2026-11-14T07:48:39.979841+00:00",
+  "source_files": 95,
+  "bundled_vosk_model": true,
+  "new_components": {
+    "backend/nexus_quantum.py": "064bbce3fc95fa1ba05b22861e1cf8b489423bc795be6f62a5201cda77c16210",
+    "backend/nexus_quantum_routes.py": "6234e2bf4ae45e7fa4f1ba23224df049043cd74d4797aed15a040105f52116e9",
+    "desktop/quantum-ui.js": "f8b8d84a9c676b7890b2c039a128940b5872edb3631d12cf3d23945ee5c64672",
+    "desktop/quantum.css": "6ab415f482b9e9e2dccc1f5279e221f26022af6a268c826366b416e187caf38c",
+    "desktop/annotate.html": "9136602e2b0066d5f6322337922e096816132b1c7cb44299b3ab8f409b176d13",
+    "desktop/annotation.js": "af8907bf56ba7b912404cdc08e4c6cd1be5d8f0b19efde86fe803c64e4de0fb9",
+    "FEATURE_MATRIX_QUANTUM.md": "5c65b0fd299e21bb391153d150a7f3127a7c4aa4fbdd9ddf239da409c993a069"
+  },
+  "source": "v6 project with additive v7 upgrade",
+  "tested": [
+    "quantum_smoke",
+    "quantum_extended",
+    "quantum_structure",
+    "singularity_smoke",
+    "v3_v4_v5_regressions",
+    "python_compileall",
+    "node_check"
+  ],
+  "limitations": "See FEATURE_MATRIX_QUANTUM.md and VALIDATION_QUANTUM.md"
+}

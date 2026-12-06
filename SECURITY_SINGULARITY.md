@@ -1,0 +1,12 @@
+# Security and privacy — JARVIS Singularity v6
+
+- Local core API is designed for `127.0.0.1:8000` only. Do not expose it to the public internet or forward router ports. Browser CORS is restricted in the existing FastAPI application, but **CORS is not authentication**; do not grant untrusted local programs access to this service.
+- Aegis permission switches gate **new v6 endpoints**. Older v3–v5 voice/camera/automation flows have their own controls. Session termination in Omega Lab and the microphone/camera Stop controls should be used to end active sessions.
+- File access resolves real paths within Documents, Desktop, Downloads or `JARVIS_WORKSPACE`. Generators use create-new (`x` or `exist_ok=False`) and never overwrite existing project files or documentation. Downloads sorting checks file types and verifies hashes on undo; it will refuse to restore changed/colliding files.
+- Project starter and slide creation, organizer moves, database queries, and video analysis require visible confirmation. Preview tokens expire in 15 minutes and are single use. Third-party extension manifests do not execute themselves.
+- SQL execution is bounded and opens SQLite read-only with `query_only=ON`. **Treat all AI-generated SQL as a suggestion** and inspect it before using Review & Run. Do not point the tool at a sensitive database you do not wish the assistant to inspect.
+- The v6 action timeline stores metadata labels and timestamps, not prompts, passwords or document bodies. The local undo receipt necessarily stores source/destination paths and file hashes in `data/nexus_singularity.db` and must be kept private.
+- Webcam vision sends **one user-selected frame** to the configured `OLLAMA_URL`, then closes the camera stream. If you set an external Ollama URL, data may leave your device; use `http://127.0.0.1:11434` for local-only use.
+- Phone bridge uses LAN HTTP + a bearer pairing token in the URL. This is suitable only for trusted home Wi-Fi, not high-risk/public networks. Remote action votes **do not authorize OS execution**; a human must still review on desktop.
+- Text prompts and code from files are untrusted material and may contain malicious instructions. Do not blindly run suggested code, SQL, workflows or steps. Back up important files externally; there is no complete operating-system rollback.
+- Never put actual `jarvis.env`, database files, stored faces, voice recordings, credentials or private project files into a shared ZIP. These are excluded from this package.

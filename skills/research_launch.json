@@ -1,0 +1,5 @@
+{
+  "name": "Research Launch",
+  "description": "Open an information resource in the web browser after approval.",
+  "steps": [{"action":"open_website","url":"https://en.wikipedia.org/"}]
+}

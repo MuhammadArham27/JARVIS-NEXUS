@@ -1,0 +1,2 @@
+# JARVIS NEXUS master expansion — foundation draft
+This is an additive developer draft, not the completed upgrade. Do not install over the production installation yet. Apply only to a separate source copy for review. It contains the E0 gap scan and initial Wave 1 primitives, not the complete feature specification. The previously delivered consolidated overlay remains unchanged. No final functional testing was performed, per user preference. Read docs/PROGRESS.md and docs/CHANGES.md for exact limitations.

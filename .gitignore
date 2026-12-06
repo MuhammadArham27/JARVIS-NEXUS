@@ -1,0 +1,138 @@
+jarvis.env
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+dist/
+*.db
+*.db-
+*.db-wal
+data/private_faces/
+data/nexus_tasks.db
+
+data/file_snapshots/
+data/nexus_infinity.db
+
+# Singularity private local state
+data/nexus_singularity.db
+data/nexus_singularity.db-shm
+data/nexus_singularity.db-wal
+
+# Quantum v7 private state and sensitive encrypted backups
+data/nexus_quantum.db*
+*.jv7
+
+# v15 private state
+data/nexus_infinity_core.db*
+data/infinity_exports/
+*.jv15
+
+# v15.3 secrets, encrypted portable bundles and received copies
+data/completion_preferences.db*
+*.jvpack
+received-jarvis-backups/
+private_phone_tls/
+
+# COMPLETE v17 private local state and rollback snapshots
+data/nexus_complete.db*
+data/complete_rollback/
+workspace/
+*.pub
+*.pfx
+*.p12
+
+# === JARVIS SECURITY AND BUILD EXCLUSIONS ===
+
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+credentials*
+secrets*
+*passphrase*
+*password*
+*tokens.json
+
+# Private runtime data
+data/
+workspace/
+workspaces/
+memory/
+logs/
+sessions/
+backups/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.log
+
+# Python environment
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node and Electron
+node_modules/
+dist/
+build/
+build-electron/
+dist-py/
+build-py/
+installer-output/
+*.asar
+
+# Local AI models
+models/
+*.onnx
+*.gguf
+*.safetensors
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.tflite
+*.bin
+
+# Generated installers and archives
+*.exe
+*.msi
+*.dll
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+
+# Testing artifacts
+test-results/
+playwright-report/
+coverage/
+.qa-browser/
+screenshots/
+recordings/
+reports/
+JARVIS_*_REPORT*
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+
+# === END JARVIS EXCLUSIONS ===

@@ -1,0 +1,61 @@
+/* APEX v11 — additive cinematic UI. All earlier styles remain intact. */
+.apex-view{--apex-bright:#83e5ff;--apex-soft:#2ab4e8;--apex-muted:#9ebdd1;--apex-stroke:rgba(67,185,234,.22);color:#d8edff}
+.apex-view .apex-head{display:flex;justify-content:space-between;gap:30px;align-items:center;margin:2px 0 26px;padding:18px 2px}
+.apex-view .apex-kicker,.apex-view .apex-label{font-size:.70rem;letter-spacing:2.1px;font-weight:800;color:#54cbea}
+.apex-view .apex-head h1{font-size:clamp(2rem,3.5vw,3.55rem);line-height:1.08;margin:9px 0 10px;font-weight:800;letter-spacing:-1.2px}
+.apex-view .apex-head h1 em{color:#74deff;font-style:normal;text-shadow:0 0 27px #118ccc88}
+.apex-view .apex-head p{max-width:810px;color:#afc6d9;line-height:1.6;margin:0}
+.apex-view .apex-head-actions,.apex-view .apex-buttons,.apex-view .apex-stage-actions,.apex-view .apex-avatar-control{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.apex-view button{background:linear-gradient(115deg,#173854,#0a243d);border:1px solid #319bc06c;color:#d5f5ff;font:700 .76rem Rajdhani,'Segoe UI',sans-serif;letter-spacing:1.1px;border-radius:9px;padding:10px 13px;cursor:pointer;transition:background .2s,box-shadow .2s,transform .2s}
+.apex-view button:hover,.apex-view button:focus-visible{background:#165071;box-shadow:0 0 0 2px #56d9fe55;transform:translateY(-1px)}
+.apex-view button:disabled{opacity:.48;cursor:wait}
+.apex-view .apex-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding:0 0 26px}
+.apex-view .apex-panel{position:relative;overflow:hidden;padding:22px;border-radius:16px;border:1px solid var(--apex-stroke);background:radial-gradient(circle at 84% -8%,#14578154,transparent 43%),linear-gradient(140deg,#081a2adf,#081527f0);box-shadow:0 13px 38px #01081544,inset 0 1px #ffffff08;min-width:0}
+.apex-view .apex-panel::before{content:'';position:absolute;width:60px;height:1px;background:#70f2ff;left:22px;top:0;box-shadow:0 0 16px #25d8f9}
+.apex-view .apex-wide{grid-column:1/-1}
+.apex-view .apex-panel h2{font:700 1.32rem Rajdhani,'Segoe UI',sans-serif;margin:11px 0 12px;color:#ecf9ff}
+.apex-view .apex-panel p,.apex-view .apex-panel small{color:var(--apex-muted);line-height:1.55}
+.apex-view .apex-panel label{display:block;color:#a8cadd;letter-spacing:.25px;font-size:.82rem;margin:13px 0 7px}
+.apex-view .apex-panel input,.apex-view .apex-panel textarea{width:100%;box-sizing:border-box;border:1px solid #28618b;background:#061523;color:#e9f7ff;border-radius:10px;padding:12px 13px;font:400 .88rem 'Segoe UI',sans-serif;resize:vertical;line-height:1.5}
+.apex-view .apex-panel input:focus,.apex-view .apex-panel textarea:focus{outline:2px solid #51c4ebaa}
+.apex-view .apex-result{margin:15px 0 6px;min-height:65px;max-height:350px;overflow:auto;border:1px solid #1e597878;padding:13px;border-radius:9px;background:#030d19;color:#b8e9ff;font:400 .78rem/1.55 ui-monospace,Consolas,monospace;overflow-wrap:anywhere;white-space:pre-wrap}
+.apex-view .apex-buttons{margin-top:13px}
+.apex-view .apex-grid-bridge{grid-template-columns:1.2fr 1fr}
+.apex-view .apex-stage{min-height:540px}
+.apex-view .apex-reactor-wrap{position:relative;display:flex;align-items:center;justify-content:center;height:380px;margin:7px 0;background:radial-gradient(circle,#0e4f6b48,transparent 60%)}
+.apex-view canvas{max-width:100%;display:block}
+.apex-view #apexReactor{width:100%;height:100%;}
+.apex-view .apex-reactor-center{pointer-events:none;position:absolute;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px;text-align:center}
+.apex-view .apex-reactor-center b{font:bold clamp(20px,3vw,36px) Rajdhani,system-ui;letter-spacing:9px;color:#e1fcff;text-shadow:0 0 15px #18cef9,0 0 45px #1eaadb}
+.apex-view .apex-reactor-center span{font-size:.64rem;letter-spacing:2px;color:#b3f6ff}
+.apex-view .apex-galaxy{min-height:540px}
+.apex-view #apexGalaxy{width:100%;height:340px;cursor:pointer;touch-action:manipulation}
+.apex-view .apex-caption{padding:10px 0;color:#78c4e3;font-size:.72rem;letter-spacing:1.25px}
+.apex-view .apex-health-list{display:grid;gap:8px;max-height:350px;overflow:auto;margin:10px 0 15px}
+.apex-view .apex-health{display:flex;justify-content:space-between;gap:15px;align-items:center;padding:12px 13px;background:#071c2d;border:1px solid #1a5873;border-radius:9px}
+.apex-view .apex-health strong{font-size:.87rem;color:#ebf9ff}
+.apex-view .apex-health small{display:block;margin-top:4px;color:#9abed5;font-size:.72rem}
+.apex-view .apex-health .apex-chip{flex-shrink:0;padding:6px 9px;font-size:.65rem;font-weight:800;letter-spacing:.45px;color:#acddeb;border:1px solid #47899c;border-radius:999px;white-space:nowrap}
+.apex-view .apex-health .apex-chip.verified_by_static_checks{color:#8df5c7;border-color:#349d78}
+.apex-view .apex-health .apex-chip.dependency_missing{color:#ffc383;border-color:#bd7f3c}
+.apex-view .apex-avatar-card{min-height:380px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center}
+.apex-view .apex-avatar-card .apex-label{align-self:flex-start}
+.apex-view .apex-face{position:relative;height:200px;width:168px;border:1px solid #40ceff;background:linear-gradient(120deg,#0d3b5a,#051626 60%,#0b3859);border-radius:45% 45% 34% 34%;box-shadow:0 0 28px #12baef66,inset 0 0 24px #39d4ff48;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;transform:perspective(420px) rotateY(-8deg)}
+.apex-view .apex-face::before{content:'';position:absolute;inset:12px;border:1px dashed #67dfffa0;border-radius:43% 43% 31% 31%;pointer-events:none}
+.apex-view .apex-face-eyes{display:flex;gap:40px;z-index:1}
+.apex-view .apex-face-eyes i{width:24px;height:11px;background:#abfaff;box-shadow:0 0 16px #35d9ff;border-radius:100% 100% 35% 35%}
+.apex-view .apex-face-mouth{width:40px;height:5px;border-radius:6px;background:#4ad1f5;box-shadow:0 0 11px #20d5ff;transition:height .12s}
+.apex-view .apex-face.speaking .apex-face-mouth{animation:apex-talk .27s ease-in-out infinite alternate}
+.apex-view .apex-face>span{position:absolute;bottom:20px;font-size:10px;letter-spacing:3px;color:#91e4ff}
+@keyframes apex-talk{from{height:3px}to{height:20px}}
+.apex-view .apex-health-title{display:flex;justify-content:space-between;gap:10px;align-items:center}
+.apex-view .apex-health-title span{font-size:10px;letter-spacing:1px;color:#8abacc}
+body.apex-coding .apex-view .apex-panel{border-color:#2e96b64f}body.apex-research .apex-view .apex-panel{border-color:#8266d75e}body.apex-meeting .apex-view .apex-panel{border-color:#36bcb36e}body.apex-monitor .apex-view .apex-panel{border-color:#d19a5263}
+@media(max-width:1150px){.apex-view .apex-grid-bridge{grid-template-columns:1fr}.apex-view .apex-galaxy{min-height:420px}.apex-view .apex-head{align-items:flex-start;flex-wrap:wrap}}
+@media(max-width:800px){.apex-view .apex-grid{grid-template-columns:1fr}.apex-view .apex-panel{padding:17px}.apex-view .apex-reactor-wrap{height:275px}.apex-view #apexGalaxy{height:280px}}
+@media(prefers-reduced-motion:reduce){.apex-view .apex-face.speaking .apex-face-mouth{animation:none}.apex-view button{transition:none}}
+
+body.apex-coding .apex-view .apex-grid-bridge .apex-galaxy{order:-1}
+body.apex-research .apex-view .apex-grid-bridge .apex-health-list{max-height:460px}
+body.apex-meeting .apex-view .apex-grid-bridge .apex-avatar-card{order:-1}
+body.apex-monitor .apex-view .apex-grid-bridge .apex-panel:has(.apex-health-list){order:-1}

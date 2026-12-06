@@ -1,0 +1,21 @@
+{
+  "name": "jarvis-nexus-companion",
+  "displayName": "JARVIS NEXUS Companion",
+  "version": "0.1.0",
+  "publisher": "local-jarvis",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "main": "./extension.cjs",
+  "activationEvents": [
+    "onCommand:jarvis.reviewSelection"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "jarvis.reviewSelection",
+        "title": "JARVIS: Review Selected Code"
+      }
+    ]
+  }
+}

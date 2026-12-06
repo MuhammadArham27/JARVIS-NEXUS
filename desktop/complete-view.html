@@ -1,0 +1,101 @@
+<section class="view complete-view" id="view-complete" data-view="complete" data-theme="cyan">
+ <header class="complete-hero">
+  <div class="complete-hero-content">
+   <p class="complete-kicker">J.A.R.V.I.S. NEXUS / COMPLETE 17.0 / LOCAL FIRST</p>
+   <h1>ONE CORE.<br><em>EVERY MISSION.</em></h1>
+   <p>Verified tools, secure reviews, encrypted memory transfer, and all your earlier JARVIS modules behind one customizable holographic command bridge.</p>
+   <div class="complete-actions"><button data-complete-action="health">◉ CHECK ACTUAL READINESS</button><button data-complete-nav="showcase" class="secondary">EXPLORE FEATURE ATLAS ↗</button></div>
+   <p class="complete-muted">No camera, microphone, OS command or remote device is activated on opening this view.</p>
+  </div>
+  <div class="complete-reactor" role="img" aria-label="Animated holographic fusion reactor">
+   <div class="complete-orbit a"></div><div class="complete-orbit b"></div><div class="complete-orbit c"></div><div class="complete-core-glow"></div><div class="complete-core-letter">J</div>
+   <span class="complete-axis top">NEURAL CORE / V17</span><span class="complete-axis bottom">◉ CONSENT-BASED AUTOMATION</span>
+  </div>
+ </header>
+ <div class="complete-metrics">
+  <article><small>PLATFORM</small><strong id="completePlatform">UNTESTED</strong><span>Actual backend check</span></article>
+  <article><small>LOCAL AI</small><strong id="completeAI">NOT CHECKED</strong><span>Ollama loopback</span></article>
+  <article><small>V17 AUTH</small><strong id="completeAuthState">LOCKED</strong><span>Local passphrase only</span></article>
+  <article><small>RESOURCE LOAD</small><strong id="completeResource">—</strong><span>Live snapshot</span></article>
+ </div>
+ <div class="complete-grid">
+  <article class="complete-card complete-wide">
+   <div class="complete-heading"><span>01 / FEATURE REALITY</span><h2>Actual Readiness Matrix</h2></div>
+   <p>These labels distinguish real checks, missing dependencies, and features that still need physical-device testing.</p>
+   <div class="complete-actions"><button data-complete-action="health">RUN READ-ONLY HEALTH CHECK</button><button class="secondary" data-complete-nav="stable">OPEN V16 COCKPIT</button></div>
+   <div class="complete-status" id="completeHealthRows" aria-live="polite">Run a readiness check to see verified software dependencies and unresolved areas.</div>
+  </article>
+  <article class="complete-card">
+   <div class="complete-heading"><span>02 / LOCAL ACCOUNT GATE</span><h2>Unlock Sensitive Actions</h2></div>
+   <p>The new v17 file tools require a locally enrolled passphrase and an expiring session. This does not provide Windows Hello or secure older API routes.</p>
+   <label class="complete-label" for="completePassphrase">Local passphrase (12+ characters)</label><input id="completePassphrase" type="password" autocomplete="new-password" maxlength="128" placeholder="Enter local passphrase"/>
+   <div class="complete-actions"><button data-complete-action="enroll">FIRST-TIME ENROLL</button><button data-complete-action="login">UNLOCK 10 MIN</button><button class="secondary" data-complete-action="logout">LOCK NOW</button></div>
+   <pre class="complete-output" id="completeAuthOutput">Not unlocked. Windows Hello requires additional platform integration.</pre>
+  </article>
+  <article class="complete-card">
+   <div class="complete-heading"><span>03 / USER EXPERIENCE</span><h2>Holographic Workstation</h2></div>
+   <p>Personalize your JARVIS color, density and motion settings without removing any of the earlier dashboards.</p>
+   <div class="complete-prefs">
+    <label class="complete-label">Theme<select id="completeTheme"><option value="cyan">Cyan Nebula</option><option value="purple">Violet Quantum</option><option value="amber">Amber Reactor</option><option value="ice">Ice White</option></select></label>
+    <label class="complete-label">Layout<select id="completeLayout"><option value="mission">Mission Bridge</option><option value="focus">Focus</option><option value="operations">Operations</option></select></label>
+    <label class="complete-label">Animations<select id="completeMotion"><option value="normal">Cinematic</option><option value="reduced">Reduced motion</option></select></label>
+   </div>
+   <div class="complete-actions"><button data-complete-action="save-prefs">SAVE SETTINGS</button><button class="secondary" data-complete-nav="settings">OLDER SETTINGS ↗</button></div>
+   <pre class="complete-output" id="completePrefsOutput">Theme changes apply to this cockpit immediately; persistent settings require unlock.</pre>
+  </article>
+  <article class="complete-card complete-wide">
+   <div class="complete-heading"><span>04 / VERIFIED FILE WORKFLOWS</span><h2>Review → Execute → Verify → Roll Back</h2></div>
+   <p>Scoped to <code>JARVIS_WORKSPACE</code> (or the bundled <code>workspace</code> folder). No shell commands, scripts, unrestricted browser actions or automatic system changes.</p>
+   <div class="complete-builder">
+    <label class="complete-label">Step<select id="completeStepKind"><option value="write_text">Write reviewed text</option><option value="mkdir">Create folder</option><option value="copy_file">Copy workspace file</option><option value="verify_file">Verify file hash</option><option value="read_excerpt">Read excerpt</option></select></label>
+    <label class="complete-label">Relative path<input id="completeStepPath" placeholder="demo/notes.md" maxlength="300"/></label>
+    <label class="complete-label">Copy source (optional)<input id="completeStepSource" placeholder="demo/source.md" maxlength="300"/></label>
+   </div>
+   <label class="complete-label">New file content (for Write Text only)<textarea id="completeStepContent" rows="3" maxlength="100000" placeholder="# Example\nOnly approved text files will be changed."></textarea></label>
+   <div class="complete-actions"><button data-complete-action="add-step">+ ADD STEP</button><button data-complete-action="preview" class="secondary">PREVIEW + HASH</button><button data-complete-action="execute" id="completeExecute" disabled>APPROVE & EXECUTE</button><button data-complete-action="rollback" class="secondary" id="completeRollback" disabled>VERIFY & ROLLBACK</button></div>
+   <div class="complete-steps" id="completeDraft">No steps drafted.</div>
+   <pre class="complete-output" id="completeMissionOutput">Review diffs, then approve changes. Modified files have backup receipts and SHA-256 verification.</pre>
+  </article>
+  <article class="complete-card">
+   <div class="complete-heading"><span>05 / UNIFIED MEMORY SEARCH</span><h2>Remembered Context</h2></div>
+   <p>Search earlier local memories, saved conversation text and memory compartments with source labels. Nothing is sent to cloud AI.</p>
+   <div class="complete-actions"><input id="completeMemoryQuery" placeholder="Search saved knowledge..." maxlength="120"/><button data-complete-action="memory">SEARCH</button></div>
+   <pre class="complete-output" id="completeMemoryOutput">Only explicit local searches run here.</pre>
+  </article>
+  <article class="complete-card">
+   <div class="complete-heading"><span>06 / DEVICE BACKUPS</span><h2>Encrypted Memory Transfer</h2></div>
+   <p>Reuse v15.3 passphrase-encrypted memory and selected preferences; import is review-first, additive, and cannot silently overwrite conflicts. No automatic full-database sync.</p>
+   <label class="complete-label">Encryption passphrase<input id="completeSyncPass" type="password" autocomplete="off" placeholder="14+ characters"/></label>
+   <label class="complete-label">Import package path<input id="completeSyncPath" placeholder="Absolute path inside data/exports or JARVIS_WORKSPACE"/></label>
+   <div class="complete-actions"><button data-complete-action="sync-export">ENCRYPT EXPORT</button><button data-complete-action="sync-preview" class="secondary">REVIEW IMPORT</button><button data-complete-action="sync-import" id="completeSyncImport" disabled>APPROVE IMPORT</button></div>
+   <pre class="complete-output" id="completeSyncOutput">No encrypted package has been created or imported.</pre>
+  </article>
+  <article class="complete-card">
+   <div class="complete-heading"><span>07 / SIGNED UPDATE SAFETY</span><h2>Verify Before Installing</h2></div>
+   <p>Check a ZIP against its SHA-256 manifest and an out-of-band pinned Ed25519 public key. Verifies only; never installs automatically.</p>
+   <label class="complete-label">Manifest JSON in workspace<input id="completeUpdateManifest" placeholder="updates/release.json"/></label>
+   <label class="complete-label">Release ZIP in workspace<input id="completeUpdateArchive" placeholder="updates/release.zip"/></label>
+   <label class="complete-label">Trusted public key in workspace<input id="completeUpdateKey" placeholder="updates/trusted.pub"/></label>
+   <button data-complete-action="update">VERIFY SIGNATURE + HASH</button>
+   <pre class="complete-output" id="completeUpdateOutput">Not verified. Never trust a public key downloaded with an unverified update.</pre>
+  </article>
+  <article class="complete-card">
+   <div class="complete-heading"><span>08 / COMMUNICATION & TRACEABILITY</span><h2>Local Notification Inbox</h2></div>
+   <p>Save local status messages; optional phone integrations remain separate and need trusted pairing.</p>
+   <label class="complete-label">Title<input id="completeNoteTitle" maxlength="100" placeholder="Mission finished"/></label>
+   <label class="complete-label">Message<textarea id="completeNoteMessage" rows="2" maxlength="500" placeholder="Your message..."></textarea></label>
+   <div class="complete-actions"><button data-complete-action="notify">SAVE NOTIFICATION</button><button class="secondary" data-complete-action="inbox">VIEW INBOX</button><button class="secondary" data-complete-action="activity">ACTIVITY HISTORY</button></div>
+   <pre class="complete-output" id="completeNotificationsOutput">No inbox activity requested.</pre>
+  </article>
+  <article class="complete-card complete-wide">
+   <div class="complete-heading"><span>09 / YOUR FULL JARVIS ECOSYSTEM</span><h2>Mission Shortcuts</h2></div>
+   <div class="complete-links">
+    <button data-complete-nav="chat">◇ AI CONVERSATION ↗</button><button data-complete-nav="completion">⇄ DEVICES & VOICE ↗</button>
+    <button data-complete-nav="omega">✧ AGENT BLUEPRINTS ↗</button><button data-complete-nav="intelligence">⌘ CODE & DOCUMENTS ↗</button>
+    <button data-complete-nav="vision">◎ SCREEN AWARENESS ↗</button><button data-complete-nav="infinity-guardian">⬡ PRIVACY & RECOVERY ↗</button>
+    <button data-complete-nav="horizon-studio">✦ MULTIMEDIA STUDIO ↗</button><button data-complete-nav="showcase">▦ FULL FEATURE ATLAS ↗</button>
+   </div>
+  </article>
+ </div>
+ <footer class="complete-footer">J.A.R.V.I.S. COMPLETE v17 · LOCAL FIRST · PERMISSIONED ACTIONS · NO SIMULATED HARDWARE CERTIFICATION</footer>
+</section>

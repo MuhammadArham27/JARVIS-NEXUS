@@ -1,0 +1,65 @@
+[
+  {
+    "suite": "tools/stable_validation.py",
+    "status": "passed",
+    "code": 0,
+    "sec": 2.7,
+    "error": ""
+  },
+  {
+    "suite": "tests/test_infinity_core_smoke.py",
+    "status": "passed",
+    "code": 0,
+    "sec": 4.4,
+    "error": ""
+  },
+  {
+    "suite": "tests/test_nebula_smoke.py",
+    "status": "passed",
+    "code": 0,
+    "sec": 3.7,
+    "error": ""
+  },
+  {
+    "suite": "tests/test_horizon_smoke.py",
+    "status": "passed",
+    "code": 0,
+    "sec": 3.3,
+    "error": ""
+  },
+  {
+    "suite": "tests/test_eclipse_smoke.py",
+    "status": "passed",
+    "code": 0,
+    "sec": 2.3,
+    "error": ""
+  },
+  {
+    "suite": "tests/test_apex_smoke.py",
+    "status": "passed",
+    "code": 0,
+    "sec": 2.2,
+    "error": ""
+  },
+  {
+    "suite": "tests/test_titan_smoke.py",
+    "status": "passed",
+    "code": 0,
+    "sec": 3.8,
+    "error": ""
+  },
+  {
+    "suite": "tests/test_cosmos_smoke.py",
+    "status": "passed",
+    "code": 0,
+    "sec": 4.4,
+    "error": ""
+  },
+  {
+    "suite": "tests/test_quantum_smoke.py",
+    "status": "passed",
+    "code": 0,
+    "sec": 4.2,
+    "error": ""
+  }
+]
