@@ -290,7 +290,7 @@ No claim of production certification or unrestricted distribution rights is made
 
 <div align="center">
 
-### Muhammad Arham
+### Mohammad Arham
 
 **Computer Science & Engineering · AI Engineering · Software Development**
 
