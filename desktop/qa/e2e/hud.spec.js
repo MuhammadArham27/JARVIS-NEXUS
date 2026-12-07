@@ -1,5 +1,6 @@
 import {test,expect} from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
+import {mockQaAuth, unlockQaHud} from '../auth-fixture.mjs';
 const groups=['COMMAND CORE','AI BRAIN','MISSIONS','WORKSPACE & KNOWLEDGE','COMMUNICATIONS','VISION & DEVICES','ANALYTICS','SYSTEM & GUARDIAN'];
 const liveReads=new Set(['/health','/nexus/system','/nexus/reminders','/nexus/selftest/report']);
 const mock={
@@ -26,6 +27,7 @@ test.beforeEach(async({page},info)=>{
   const headers={'access-control-allow-origin':'http://127.0.0.1:5199','access-control-allow-headers':'*','access-control-allow-methods':'GET, POST, OPTIONS'};
   const method=route.request().method();
   if(method==='OPTIONS')return route.fulfill({status:204,headers});
+  if(await mockQaAuth(route,u.pathname,headers))return;
   if(method!=='GET')return route.fulfill({status:403,headers,json:{detail:'Write blocked by browser diagnostic fixture'}});
   if(real&&liveReads.has(u.pathname)){
    const port=Number(process.env.JARVIS_TEST_PORT);
@@ -59,6 +61,7 @@ async function openHUD(page){
  // Wait for the real startup sequence, not a hidden or forced click.
  await page.waitForFunction(()=>sessionStorage.getItem('jarvis_v7_boot_seen')==='true');
  await expect(page.locator('#sgBoot')).toBeHidden();
+ await unlockQaHud(page);
 }
 for(const name of groups){
  test(`navigation: ${name}`,async({page})=>{

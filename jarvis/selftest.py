@@ -17,6 +17,8 @@ import time
 import traceback
 from pathlib import Path
 
+import psutil
+
 from jarvis.legacy_migrations import (
     BACKEND_CASES,
     BROWSER_CASES,
@@ -127,7 +129,14 @@ def main():
     parser.add_argument("--report-dir",type=Path,default=ROOT/"reports")
     parser.add_argument("--backend-only",action="store_true",help="Run backend diagnostics only; full gate remains PARTIAL.")
     parser.add_argument("--audit-npm",action="store_true",help="Opt in to querying public npm security advisories with package metadata only.")
+    parser.add_argument(
+        "--ci", action="store_true",
+        help="Verify automated CI without claiming hardware certification."
+    )
     args=parser.parse_args()
+
+    if args.ci and args.backend_only:
+        parser.error("--ci requires the full automated suite.")
     report_dir=args.report_dir.resolve()
     # Caller is local CLI; API uses a fixed report destination, not a user-provided path.
     report_dir.mkdir(parents=True,exist_ok=True)
@@ -146,11 +155,47 @@ def main():
         report["stage"]=name;publish();print(f"=== {name} ===",flush=True)
         try:
             # Raw logs remain in the disposable directory, never in production reports.
-            result=subprocess.run(cmd,cwd=cwd,env=env,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,  # nosec B603
-                                 timeout=timeout,text=True,encoding="utf-8",errors="replace",check=False)
-            output=result.stdout or ""
-            (run_dir/f"stage_{len(steps)+1:02}.txt").write_text(output,encoding="utf-8")
-            code=result.returncode
+            stage_log = run_dir / f"stage_{len(steps)+1:02}.txt"
+            with stage_log.open("wb") as handle:
+                process = subprocess.Popen(  # nosec B603
+                    cmd, cwd=cwd, env=env,
+                    stdout=handle, stderr=subprocess.STDOUT
+                )
+                try:
+                    code = process.wait(timeout=timeout)
+                except subprocess.TimeoutExpired:
+                    try:
+                        children = psutil.Process(
+                            process.pid
+                        ).children(recursive=True)
+                    except psutil.NoSuchProcess:
+                        children = []
+
+                    try:
+                        for child in reversed(children):
+                            try:
+                                child.kill()
+                            except psutil.NoSuchProcess:
+                                continue
+                    finally:
+                        if process.poll() is None:
+                            process.kill()
+                        process.wait(timeout=10)
+
+                    _, alive = psutil.wait_procs(
+                        children, timeout=10
+                    )
+
+                    if alive:
+                        raise RuntimeError(
+                            "Diagnostic child processes did not terminate."
+                        )
+
+                    raise
+
+            output = stage_log.read_text(
+                encoding="utf-8", errors="replace"
+            )
             # Only include bounded test counts and exit codes. Avoid accidental secrets in tracebacks.
             counts=re.findall(r"(?<!:)\b\d+\s+(?:passed|failed|errors?|warnings?|skipped|xfailed)\b",output,re.IGNORECASE)
             steps.append({"name":name,"status":"PASS" if code==0 else "FAIL","exit_code":code,
@@ -485,6 +530,43 @@ def main():
     report["total_stages"]=len(steps)
     report["running"]=False;report["stage"]="Finished"
     report["status"]="FAIL" if any(s["status"]=="FAIL" for s in steps) else "PARTIAL"
+
+    required_stages = {
+        "Backend pytest + coverage + route gate",
+        "OpenAPI contract audit (schema only)",
+        "Malformed JSON rejection (separate request contract gate)",
+        "Python dependency compatibility",
+        "Legacy static UI contract audit",
+        "Ruff",
+        "Mypy",
+        "Bandit",
+        "Python syntax",
+        "WebSocket and phone functional coverage gate",
+        "Frontend Vitest",
+        "Frontend ESLint",
+        "Frontend Playwright (mock API)",
+        "Frontend Playwright (isolated real API)",
+        "Legacy Chromium interaction audit (mock API)",
+        "Legacy standalone test migration gate",
+    }
+
+    required_stages.update(
+        "Legacy migrated: " + case for case in BACKEND_CASES
+    )
+
+    completed = {step["name"] for step in steps}
+
+    automated_ok = (
+        required_stages.issubset(completed)
+        and all(step["status"] == "PASS" for step in steps)
+        and report.get("missing_managed_tests") == []
+        and report.get("legacy_tests_pending_review") == []
+    )
+
+    report["automated_ci_status"] = (
+        "NOT-RUN" if args.backend_only
+        else "PASS" if automated_ok else "FAIL"
+    )
     # A full PASS is impossible until the outstanding suite requirements are implemented.
     report["limitations"]=["Schema audit is not functional testing. No full per-route happy-path and negative matrix yet.",
       "No complete Electron IPC, visual baseline, accessibility or performance gate yet.",
@@ -521,6 +603,15 @@ def main():
     for artifact in ("TEST_REPORT.json","TEST_REPORT.md","TEST_REPORT.html","SELFTEST_PROGRESS.json"):
         shutil.copy2(report_dir/artifact,run_dir/artifact)
     print(f"Detailed diagnostics: {run_dir}",flush=True)
+    print(
+        "Automated CI status:",
+        report["automated_ci_status"],
+        flush=True
+    )
+
+    if args.ci:
+        return 0 if automated_ok else 1
+
     return 1 if report["status"]!="PASS" else 0
 
 if __name__=="__main__":raise SystemExit(main())

@@ -20,7 +20,7 @@ jobs:
         run: |
           $env:PLAYWRIGHT_BROWSERS_PATH = "$pwd\.qa-browser"
           npx playwright install chromium
-      - run: python -m jarvis.selftest
+      - run: python -m jarvis.selftest --ci
       - uses: actions/upload-artifact@v4
         if: always()
         with:

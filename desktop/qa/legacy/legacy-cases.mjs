@@ -1,6 +1,7 @@
 // Migrated legacy Chromium assertions. All API traffic is synthetic.
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
+import {mockQaAuth, unlockQaHud} from '../auth-fixture.mjs';
 
 const groups = {
   'COMMAND CORE': ['dashboard','apex','titan','eclipse','horizon','nebula','infinity-core','prime','cosmos'],
@@ -65,12 +66,14 @@ export async function runLegacy(page, name, baseURL, screenshot) {
     requests.push(u.pathname);
     const headers={'access-control-allow-origin':baseURL,'access-control-allow-headers':'*','access-control-allow-methods':'GET, POST, PUT, DELETE, OPTIONS'};
     if(route.request().method()==='OPTIONS')return route.fulfill({status:204,headers});
+    if(await mockQaAuth(route,u.pathname,headers))return;
     const generic={ok:true,status:'ok',items:[],results:[],reminders:[],models:[],checks:{},features:[],goals:[],events:[],permissions:[],branches:[],workspaces:[],available:true};
     return route.fulfill({status:200,headers,json:{...generic,...fake[u.pathname]}});
   });
   await page.goto(baseURL+'/');
   await page.waitForFunction(()=>sessionStorage.getItem('jarvis_v7_boot_seen')==='true');
   await page.locator('#sgBoot').waitFor({state:'hidden'});
+  await unlockQaHud(page);
   const nav=page.getByRole('navigation',{name:'Main options',exact:true});
   const sub=page.getByRole('navigation',{name:'Selected option tools'});
   async function move(view) {

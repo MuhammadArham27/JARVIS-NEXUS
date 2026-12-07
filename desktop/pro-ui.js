@@ -302,7 +302,9 @@ window.fetch=async(input,init)=>{
     broadcast(null);
     openGate();
    }
-  }catch{}
+  }catch{
+   // Non-JSON responses have no authentication error detail.
+  }
  }
 
  return response;

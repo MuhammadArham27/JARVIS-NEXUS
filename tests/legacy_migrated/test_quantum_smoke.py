@@ -32,7 +32,11 @@ def test_migrated_workflow():
             assert client.post('/nexus/quantum/sandbox/run', json={'language': 'python', 'source': 'print(1)', 'confirmed': False}).status_code == 403
             assert client.post('/nexus/quantum/sandbox/run', json={'language': 'python', 'source': 'print(1)', 'confirmed': True}).status_code == 403
             assert client.put('/nexus/quantum/permissions/sandbox', json={'enabled': True}).status_code == 200
-            assert client.post('/nexus/quantum/sandbox/run', json={'language': 'python', 'source': 'print(1)', 'confirmed': True}).status_code in (400, 503)
+            # Offline QA must never depend on host Docker availability.
+            with patch.object(q, 'docker_available', return_value=False) as available:
+                response = client.post('/nexus/quantum/sandbox/run', json={'language': 'python', 'source': 'print(1)', 'confirmed': True})
+                assert response.status_code in (400, 503), response.text
+                available.assert_called_once()
             assert client.post('/nexus/quantum/files/search', json={'folder': str(ws), 'query': 'python project'}).json()['results'][0]['title'] == 'project.py'
             assert client.post('/nexus/quantum/files/search', json={'folder': str(r), 'query': 'secret'}).status_code == 403
             assert client.post('/nexus/quantum/files/inspect', json={'path': str(ws / 'project.py')}).json()['checks']
